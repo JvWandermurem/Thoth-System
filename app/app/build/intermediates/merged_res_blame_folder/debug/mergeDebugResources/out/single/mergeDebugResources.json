@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.thoth.app-debug-79:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.thoth.app-main-81:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/wander/.gradle/daemon/8.14/com.thoth.app-debug-79:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/wander/.gradle/daemon/8.14/com.thoth.app-main-81:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/wander/.gradle/daemon/8.14/com.thoth.app-debug-79:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/wander/.gradle/daemon/8.14/com.thoth.app-main-81:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/wander/.gradle/daemon/8.14/com.thoth.app-debug-79:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/wander/.gradle/daemon/8.14/com.thoth.app-main-81:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/wander/.gradle/daemon/8.14/com.thoth.app-debug-79:/xml_file_paths.xml.flat",
+        "source": "/home/wander/.gradle/daemon/8.14/com.thoth.app-main-81:/xml/file_paths.xml"
+    }
+]

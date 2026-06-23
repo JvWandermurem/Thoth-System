@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "264361026881",
+    "project_id": "thoth-7e8f0",
+    "storage_bucket": "thoth-7e8f0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264361026881:android:cab2c76b7dac0f0237adc0",
+        "android_client_info": {
+          "package_name": "com.thoth.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBm6-w8m7jhLwk0u3-0weU__RJMkzaYcqs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

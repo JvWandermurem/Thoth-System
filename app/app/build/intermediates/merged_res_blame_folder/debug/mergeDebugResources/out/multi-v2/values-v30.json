@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.thoth.app-mergeDebugResources-77:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/home/wander/.gradle/caches/8.14/transforms/b6759ef9ca05aeec1924fdb2b539d97e/transformed/material3-release/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

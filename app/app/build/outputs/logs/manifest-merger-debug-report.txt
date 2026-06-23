@@ -1,0 +1,808 @@
+-- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:41:9-49:20
+	android:grantUriPermissions
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:45:13-47
+	android:authorities
+		INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:43:13-64
+	android:exported
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:44:13-37
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:42:13-62
+manifest
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:2:1-53:12
+INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:2:1-53:12
+INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:2:1-53:12
+INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:2:1-53:12
+MERGED from [com.patrykandpatrick.vico:compose-m3:1.13.1] /home/wander/.gradle/caches/8.14/transforms/3fbecded7f786f1a017447143bcdafed/transformed/compose-m3-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.patrykandpatrick.vico:compose:1.13.1] /home/wander/.gradle/caches/8.14/transforms/97a29383c517413c5ef908921717047a/transformed/compose-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-video:1.3.4] /home/wander/.gradle/caches/8.14/transforms/6820f209f6f963258eb9c7d9be602f76/transformed/camera-video-1.3.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-view:1.3.4] /home/wander/.gradle/caches/8.14/transforms/df9e9560380876bde132415910759fdf/transformed/camera-view-1.3.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] /home/wander/.gradle/caches/8.14/transforms/2cb30cea71854fdf5c8ed3a9a9710088/transformed/camera-lifecycle-1.3.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.3.4] /home/wander/.gradle/caches/8.14/transforms/b13e9298dd10f0070fa8b24c11959a7b/transformed/camera-core-1.3.4/AndroidManifest.xml:17:1-36:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] /home/wander/.gradle/caches/8.14/transforms/96d980af7c4d99f60409b94d4e61afc6/transformed/coil-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /home/wander/.gradle/caches/8.14/transforms/e7743bc5f8d9151ad01175e11938bbcd/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.7.0] /home/wander/.gradle/caches/8.14/transforms/fdf9996081258a8a321cec52cc8d0953/transformed/coil-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] /home/wander/.gradle/caches/8.14/transforms/0179278eb52eb18064787f686649138e/transformed/coil-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/wander/.gradle/caches/8.14/transforms/0a288bff73cbb36e88625638065149f5/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/wander/.gradle/caches/8.14/transforms/d1bdc0674b514d5fbf7725d02de07efd/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/wander/.gradle/caches/8.14/transforms/0aebc92d10cbe644a9d32073c0514823/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/wander/.gradle/caches/8.14/transforms/899710a82144be5df6ceba418510977f/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.8.4] /home/wander/.gradle/caches/8.14/transforms/20f4c5695593b93359826d6c06feb20d/transformed/navigation-common-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] /home/wander/.gradle/caches/8.14/transforms/ccab7b2d5891512a0e3b79e740dbc380/transformed/navigation-runtime-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] /home/wander/.gradle/caches/8.14/transforms/7260986738206d214a560932a216ab51/transformed/navigation-common-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] /home/wander/.gradle/caches/8.14/transforms/fd2baca6cbb81980210ab5f2d68c0494/transformed/navigation-runtime-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.4] /home/wander/.gradle/caches/8.14/transforms/a5528cc862ff1b6021ed6ceb876b98ef/transformed/navigation-compose-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /home/wander/.gradle/caches/8.14/transforms/b6759ef9ca05aeec1924fdb2b539d97e/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:hilt-android:2.52] /home/wander/.gradle/caches/8.14/transforms/15b28a28b3bc741c453c13922ac623cf/transformed/hilt-android-2.52/AndroidManifest.xml:16:1-19:12
+MERGED from [com.google.firebase:firebase-messaging-ktx:24.1.0] /home/wander/.gradle/caches/8.14/transforms/33bd8f0bd6026e6d0b63ab0f43ff4319/transformed/firebase-messaging-ktx-24.1.0/AndroidManifest.xml:17:1-32:12
+MERGED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:17:1-66:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/wander/.gradle/caches/8.14/transforms/2da6fbc829dc32825b0098676ba673d0/transformed/play-services-base-18.0.1/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/wander/.gradle/caches/8.14/transforms/590e3cae0441a382bfccc8be515c6176/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /home/wander/.gradle/caches/8.14/transforms/903e3d1b791ddd8b59986d2a2be84c16/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /home/wander/.gradle/caches/8.14/transforms/45c9c1b14ae9d0877dd95874bd269bbf/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /home/wander/.gradle/caches/8.14/transforms/a50cbaa4403b6457ec898759340b0176/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:2:1-13:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /home/wander/.gradle/caches/8.14/transforms/f39e625de4889deaaae70d741716d771/transformed/play-services-stats-17.0.2/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.room:room-runtime:2.6.1] /home/wander/.gradle/caches/8.14/transforms/99bc94cdd999475f662067c38079abfe/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /home/wander/.gradle/caches/8.14/transforms/6244d233c0342b624601afa03e1c80af/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/wander/.gradle/caches/8.14/transforms/316abdea6375ae398ffca44207b6154b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/94e7d954760e6b180273943093b1737d/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/wander/.gradle/caches/8.14/transforms/2051d17823c32e483821a7ef494497dc/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/wander/.gradle/caches/8.14/transforms/c0f47a00456ac96d1fbd15bcf67675ce/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/wander/.gradle/caches/8.14/transforms/dcbf10b42be26b9e9f14a24788d105b5/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/a63579d640f6c5661ae6c0b8f109f46d/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/862ca2fcca17600a84e3db46d643af04/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/b754bb537bd33cf210a6b96760abe1f1/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/3f058711ffc7938dbf8199fa00c55adb/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/9f5d7fb7689bf7935964bd6b70d9b66d/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/2e78e3c3812b3f7693a805de453d9d5e/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/2bdd8119956033997988ae515ebbf93c/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/d62f748c464ed0d51eaf94ae0d420080/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/fce03ec3045c5245d761b02cba20cb30/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/1aa0ef9250e28cb6b3d049d1a56e2e10/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/a35d283387c625486f0ffa75210a5225/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/7347af0da857974708a876e0b9651246/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/wander/.gradle/caches/8.14/transforms/1a4800ee918264f2884140b17c4e901f/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/wander/.gradle/caches/8.14/transforms/2c580aee1a326b10eb411ddd20047c35/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/56e83363e52ae7dc8f8e7276b5b1d4fa/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/wander/.gradle/caches/8.14/transforms/e6b76b2eed7ef1a5733183a495911832/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/20c6c2e845eea72987f8187701019b73/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/5ae510c1ca95ad34f09a29a81b4c7976/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/wander/.gradle/caches/8.14/transforms/15ff2b351e336d5e9feb16f1b485bbfe/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/wander/.gradle/caches/8.14/transforms/63cd9fda415c330a12c743948bf86bc5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/wander/.gradle/caches/8.14/transforms/c0deab2d0392a4c17616b2a40e68c1ff/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/474dadeeba6880d77fa1a693904f5070/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/d496484195ccb215dd51a20545251661/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/wander/.gradle/caches/8.14/transforms/297b4d4d30df6af1a6983317b9f045ca/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [com.patrykandpatrick.vico:core:1.13.1] /home/wander/.gradle/caches/8.14/transforms/85876d62b8f47c8352822ceccf2a20b3/transformed/core-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /home/wander/.gradle/caches/8.14/transforms/78ebc95fea60fa804afd38218da3ab50/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.1] /home/wander/.gradle/caches/8.14/transforms/efd6c6a018527babd0e1c2be3ecb5009/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /home/wander/.gradle/caches/8.14/transforms/eea066430b43cf03928ce8f9a42cf839/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] /home/wander/.gradle/caches/8.14/transforms/b2484d697c2062eccbb7b14d0e4fb3bf/transformed/firebase-installations-interop-17.1.1/AndroidManifest.xml:15:1-19:12
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] /home/wander/.gradle/caches/8.14/transforms/d5e8c30f75ab8f61b6690c085ebce51c/transformed/play-services-tasks-18.1.0/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] /home/wander/.gradle/caches/8.14/transforms/15c2c3931af879edc0c219857f377008/transformed/play-services-basement-18.3.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.5.1] /home/wander/.gradle/caches/8.14/transforms/9ab9fbe8fd9a0a6d916691b1958e886c/transformed/fragment-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/wander/.gradle/caches/8.14/transforms/c30714a54c35aab06a7da4683fbbe55a/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/wander/.gradle/caches/8.14/transforms/cf0473ab65cbfdb26448c26d57b42c83/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/abcba166e9e840125e8edc7b66a6fb80/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/39a19aae842024bd6b0a3a358b517d2f/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/1b0b244b90b0ce3f302a659497a7367f/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/4f522c4b5dd90270aa39416117c55ae6/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/ad0b3b08bfb4f12d74de202713a93fca/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/0385fecbfe32c077da9dfaee6d889a3c/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.9.3] /home/wander/.gradle/caches/8.14/transforms/e9c55289223e0c130ed9225a478966f3/transformed/activity-compose-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] /home/wander/.gradle/caches/8.14/transforms/34f59586a2cb4463de7f4fe19bd07b0f/transformed/activity-ktx-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.3] /home/wander/.gradle/caches/8.14/transforms/f73cec6f01316d75e4ea53358cd25c61/transformed/activity-1.9.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/wander/.gradle/caches/8.14/transforms/4ee392c28eb0f814050287b5ba761577/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/wander/.gradle/caches/8.14/transforms/2f6774a80095ef7eb507092b4c1abd54/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /home/wander/.gradle/caches/8.14/transforms/9ef445b6539fb7415b0f2d01394b4573/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/wander/.gradle/caches/8.14/transforms/cf6e3725a7b27e03b68448a473639d0e/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/wander/.gradle/caches/8.14/transforms/3a5a46eef8b6ce886cb74a75ed4354fe/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/wander/.gradle/caches/8.14/transforms/70232bc26e0b421a04b513f4130c5b24/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/wander/.gradle/caches/8.14/transforms/26cde27d3e59b0b6ad578418e9757dbf/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/wander/.gradle/caches/8.14/transforms/f515ba87ecbe935f7fbeb6ed07dba254/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.15.0] /home/wander/.gradle/caches/8.14/transforms/e9eb006600d526ab140a7778f8c5150b/transformed/core-ktx-1.15.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/wander/.gradle/caches/8.14/transforms/61d52c01f3852099e99cdf21b0b4a143/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/wander/.gradle/caches/8.14/transforms/54f6c6d1943a6393e60bf04e134321b2/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/wander/.gradle/caches/8.14/transforms/bf3e2a4a7392714bfae69dc86efcb024/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/wander/.gradle/caches/8.14/transforms/0929e77b9f5152a77de5d89f3193a722/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/wander/.gradle/caches/8.14/transforms/054996976096af3790428c6a5207094f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /home/wander/.gradle/caches/8.14/transforms/33b5534798f198ba206ec7f5a14bdcb0/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/wander/.gradle/caches/8.14/transforms/a3f37af424071053362f9270181f07dc/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/wander/.gradle/caches/8.14/transforms/e67cf6b6ca854680d8c7694a110391ab/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/wander/.gradle/caches/8.14/transforms/54759b71a781b476480a1ecd37409166/transformed/firebase-components-18.0.0/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/wander/.gradle/caches/8.14/transforms/40e6e1bf40e4e5ee5ea7492be16e2035/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /home/wander/.gradle/caches/8.14/transforms/4a0069d99b973438c2b62b3873366ced/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:15:1-31:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:15:1-37:12
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /home/wander/.gradle/caches/8.14/transforms/9424bbb87ad1ad8817d8688c776c8e9d/transformed/firebase-encoders-json-18.0.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] /home/wander/.gradle/caches/8.14/transforms/f4c74a25ff9f98e9b543161671ddff73/transformed/transport-api-3.1.0/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/wander/.gradle/caches/8.14/transforms/556edf3a36b8d55861d8f14778b356e9/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/wander/.gradle/caches/8.14/transforms/1474905b95d3096e33e72b05f2bd1f46/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /home/wander/.gradle/caches/8.14/transforms/008858ace7dcde5862a57afc65bafcc7/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/wander/.gradle/caches/8.14/transforms/b55ac577b8c848be83d6d90a1f0a3747/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.52] /home/wander/.gradle/caches/8.14/transforms/511bb617eeda4064638d94caf412508d/transformed/dagger-lint-aar-2.52/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:4:5-67
+MERGED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /home/wander/.gradle/caches/8.14/transforms/a50cbaa4403b6457ec898759340b0176/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /home/wander/.gradle/caches/8.14/transforms/a50cbaa4403b6457ec898759340b0176/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:25:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:25:5-67
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:4:22-64
+uses-permission#android.permission.CAMERA
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:5:5-65
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:5:22-62
+uses-feature#android.hardware.camera
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:6:5-85
+	android:required
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:6:58-82
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:6:19-57
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:9:5-77
+MERGED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:23:5-77
+MERGED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:23:5-77
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:9:22-74
+application
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:11:5-51:19
+INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:11:5-51:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] /home/wander/.gradle/caches/8.14/transforms/b13e9298dd10f0070fa8b24c11959a7b/transformed/camera-core-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] /home/wander/.gradle/caches/8.14/transforms/b13e9298dd10f0070fa8b24c11959a7b/transformed/camera-core-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [com.google.firebase:firebase-messaging-ktx:24.1.0] /home/wander/.gradle/caches/8.14/transforms/33bd8f0bd6026e6d0b63ab0f43ff4319/transformed/firebase-messaging-ktx-24.1.0/AndroidManifest.xml:22:5-30:19
+MERGED from [com.google.firebase:firebase-messaging-ktx:24.1.0] /home/wander/.gradle/caches/8.14/transforms/33bd8f0bd6026e6d0b63ab0f43ff4319/transformed/firebase-messaging-ktx-24.1.0/AndroidManifest.xml:22:5-30:19
+MERGED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:28:5-64:19
+MERGED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:28:5-64:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/wander/.gradle/caches/8.14/transforms/2da6fbc829dc32825b0098676ba673d0/transformed/play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/wander/.gradle/caches/8.14/transforms/2da6fbc829dc32825b0098676ba673d0/transformed/play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/wander/.gradle/caches/8.14/transforms/590e3cae0441a382bfccc8be515c6176/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/wander/.gradle/caches/8.14/transforms/590e3cae0441a382bfccc8be515c6176/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /home/wander/.gradle/caches/8.14/transforms/903e3d1b791ddd8b59986d2a2be84c16/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /home/wander/.gradle/caches/8.14/transforms/903e3d1b791ddd8b59986d2a2be84c16/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /home/wander/.gradle/caches/8.14/transforms/45c9c1b14ae9d0877dd95874bd269bbf/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /home/wander/.gradle/caches/8.14/transforms/45c9c1b14ae9d0877dd95874bd269bbf/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /home/wander/.gradle/caches/8.14/transforms/f39e625de4889deaaae70d741716d771/transformed/play-services-stats-17.0.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /home/wander/.gradle/caches/8.14/transforms/f39e625de4889deaaae70d741716d771/transformed/play-services-stats-17.0.2/AndroidManifest.xml:7:5-20
+MERGED from [androidx.room:room-runtime:2.6.1] /home/wander/.gradle/caches/8.14/transforms/99bc94cdd999475f662067c38079abfe/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /home/wander/.gradle/caches/8.14/transforms/99bc94cdd999475f662067c38079abfe/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/wander/.gradle/caches/8.14/transforms/2c580aee1a326b10eb411ddd20047c35/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/wander/.gradle/caches/8.14/transforms/2c580aee1a326b10eb411ddd20047c35/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] /home/wander/.gradle/caches/8.14/transforms/d5e8c30f75ab8f61b6690c085ebce51c/transformed/play-services-tasks-18.1.0/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] /home/wander/.gradle/caches/8.14/transforms/d5e8c30f75ab8f61b6690c085ebce51c/transformed/play-services-tasks-18.1.0/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] /home/wander/.gradle/caches/8.14/transforms/15c2c3931af879edc0c219857f377008/transformed/play-services-basement-18.3.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] /home/wander/.gradle/caches/8.14/transforms/15c2c3931af879edc0c219857f377008/transformed/play-services-basement-18.3.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/0385fecbfe32c077da9dfaee6d889a3c/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/0385fecbfe32c077da9dfaee6d889a3c/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/wander/.gradle/caches/8.14/transforms/054996976096af3790428c6a5207094f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/wander/.gradle/caches/8.14/transforms/054996976096af3790428c6a5207094f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/wander/.gradle/caches/8.14/transforms/a3f37af424071053362f9270181f07dc/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/wander/.gradle/caches/8.14/transforms/a3f37af424071053362f9270181f07dc/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /home/wander/.gradle/caches/8.14/transforms/4a0069d99b973438c2b62b3873366ced/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:21:5-29:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /home/wander/.gradle/caches/8.14/transforms/4a0069d99b973438c2b62b3873366ced/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:21:5-29:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:25:5-39:19
+	android:extractNativeLibs
+		INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:17:9-35
+	android:label
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:15:9-41
+	android:roundIcon
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:16:9-54
+	android:icon
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:14:9-43
+	android:allowBackup
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:13:9-35
+	android:theme
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:18:9-43
+	android:usesCleartextTraffic
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:19:9-44
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:12:9-33
+activity#com.thoth.app.MainActivity
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:21:9-29:20
+	android:exported
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:23:13-36
+	android:theme
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:24:13-47
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:22:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:25:13-28:29
+action#android.intent.action.MAIN
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:26:17-69
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:26:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:27:17-77
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:27:27-74
+service#com.thoth.app.service.ThothFirebaseService
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:32:9-38:19
+	android:exported
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:33:13-57
+intent-filter#action:name:com.google.firebase.MESSAGING_EVENT
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:35:13-37:29
+action#com.google.firebase.MESSAGING_EVENT
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:36:17-78
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:36:25-75
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:46:13-48:54
+	android:resource
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:48:17-51
+	android:name
+		ADDED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml:47:17-67
+uses-sdk
+INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml
+INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml
+MERGED from [com.patrykandpatrick.vico:compose-m3:1.13.1] /home/wander/.gradle/caches/8.14/transforms/3fbecded7f786f1a017447143bcdafed/transformed/compose-m3-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [com.patrykandpatrick.vico:compose-m3:1.13.1] /home/wander/.gradle/caches/8.14/transforms/3fbecded7f786f1a017447143bcdafed/transformed/compose-m3-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [com.patrykandpatrick.vico:compose:1.13.1] /home/wander/.gradle/caches/8.14/transforms/97a29383c517413c5ef908921717047a/transformed/compose-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [com.patrykandpatrick.vico:compose:1.13.1] /home/wander/.gradle/caches/8.14/transforms/97a29383c517413c5ef908921717047a/transformed/compose-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.4] /home/wander/.gradle/caches/8.14/transforms/6820f209f6f963258eb9c7d9be602f76/transformed/camera-video-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.4] /home/wander/.gradle/caches/8.14/transforms/6820f209f6f963258eb9c7d9be602f76/transformed/camera-video-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] /home/wander/.gradle/caches/8.14/transforms/df9e9560380876bde132415910759fdf/transformed/camera-view-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] /home/wander/.gradle/caches/8.14/transforms/df9e9560380876bde132415910759fdf/transformed/camera-view-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] /home/wander/.gradle/caches/8.14/transforms/2cb30cea71854fdf5c8ed3a9a9710088/transformed/camera-lifecycle-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] /home/wander/.gradle/caches/8.14/transforms/2cb30cea71854fdf5c8ed3a9a9710088/transformed/camera-lifecycle-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] /home/wander/.gradle/caches/8.14/transforms/b13e9298dd10f0070fa8b24c11959a7b/transformed/camera-core-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] /home/wander/.gradle/caches/8.14/transforms/b13e9298dd10f0070fa8b24c11959a7b/transformed/camera-core-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /home/wander/.gradle/caches/8.14/transforms/96d980af7c4d99f60409b94d4e61afc6/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /home/wander/.gradle/caches/8.14/transforms/96d980af7c4d99f60409b94d4e61afc6/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /home/wander/.gradle/caches/8.14/transforms/e7743bc5f8d9151ad01175e11938bbcd/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /home/wander/.gradle/caches/8.14/transforms/e7743bc5f8d9151ad01175e11938bbcd/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /home/wander/.gradle/caches/8.14/transforms/fdf9996081258a8a321cec52cc8d0953/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /home/wander/.gradle/caches/8.14/transforms/fdf9996081258a8a321cec52cc8d0953/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /home/wander/.gradle/caches/8.14/transforms/0179278eb52eb18064787f686649138e/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /home/wander/.gradle/caches/8.14/transforms/0179278eb52eb18064787f686649138e/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/wander/.gradle/caches/8.14/transforms/0a288bff73cbb36e88625638065149f5/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/wander/.gradle/caches/8.14/transforms/0a288bff73cbb36e88625638065149f5/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/wander/.gradle/caches/8.14/transforms/d1bdc0674b514d5fbf7725d02de07efd/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/wander/.gradle/caches/8.14/transforms/d1bdc0674b514d5fbf7725d02de07efd/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/wander/.gradle/caches/8.14/transforms/0aebc92d10cbe644a9d32073c0514823/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/wander/.gradle/caches/8.14/transforms/0aebc92d10cbe644a9d32073c0514823/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/wander/.gradle/caches/8.14/transforms/899710a82144be5df6ceba418510977f/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/wander/.gradle/caches/8.14/transforms/899710a82144be5df6ceba418510977f/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.4] /home/wander/.gradle/caches/8.14/transforms/20f4c5695593b93359826d6c06feb20d/transformed/navigation-common-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.4] /home/wander/.gradle/caches/8.14/transforms/20f4c5695593b93359826d6c06feb20d/transformed/navigation-common-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] /home/wander/.gradle/caches/8.14/transforms/ccab7b2d5891512a0e3b79e740dbc380/transformed/navigation-runtime-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] /home/wander/.gradle/caches/8.14/transforms/ccab7b2d5891512a0e3b79e740dbc380/transformed/navigation-runtime-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] /home/wander/.gradle/caches/8.14/transforms/7260986738206d214a560932a216ab51/transformed/navigation-common-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] /home/wander/.gradle/caches/8.14/transforms/7260986738206d214a560932a216ab51/transformed/navigation-common-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] /home/wander/.gradle/caches/8.14/transforms/fd2baca6cbb81980210ab5f2d68c0494/transformed/navigation-runtime-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] /home/wander/.gradle/caches/8.14/transforms/fd2baca6cbb81980210ab5f2d68c0494/transformed/navigation-runtime-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.4] /home/wander/.gradle/caches/8.14/transforms/a5528cc862ff1b6021ed6ceb876b98ef/transformed/navigation-compose-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.4] /home/wander/.gradle/caches/8.14/transforms/a5528cc862ff1b6021ed6ceb876b98ef/transformed/navigation-compose-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /home/wander/.gradle/caches/8.14/transforms/b6759ef9ca05aeec1924fdb2b539d97e/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /home/wander/.gradle/caches/8.14/transforms/b6759ef9ca05aeec1924fdb2b539d97e/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:hilt-android:2.52] /home/wander/.gradle/caches/8.14/transforms/15b28a28b3bc741c453c13922ac623cf/transformed/hilt-android-2.52/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.52] /home/wander/.gradle/caches/8.14/transforms/15b28a28b3bc741c453c13922ac623cf/transformed/hilt-android-2.52/AndroidManifest.xml:18:3-42
+MERGED from [com.google.firebase:firebase-messaging-ktx:24.1.0] /home/wander/.gradle/caches/8.14/transforms/33bd8f0bd6026e6d0b63ab0f43ff4319/transformed/firebase-messaging-ktx-24.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-messaging-ktx:24.1.0] /home/wander/.gradle/caches/8.14/transforms/33bd8f0bd6026e6d0b63ab0f43ff4319/transformed/firebase-messaging-ktx-24.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/wander/.gradle/caches/8.14/transforms/2da6fbc829dc32825b0098676ba673d0/transformed/play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/wander/.gradle/caches/8.14/transforms/2da6fbc829dc32825b0098676ba673d0/transformed/play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/wander/.gradle/caches/8.14/transforms/590e3cae0441a382bfccc8be515c6176/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/wander/.gradle/caches/8.14/transforms/590e3cae0441a382bfccc8be515c6176/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /home/wander/.gradle/caches/8.14/transforms/903e3d1b791ddd8b59986d2a2be84c16/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /home/wander/.gradle/caches/8.14/transforms/903e3d1b791ddd8b59986d2a2be84c16/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /home/wander/.gradle/caches/8.14/transforms/45c9c1b14ae9d0877dd95874bd269bbf/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /home/wander/.gradle/caches/8.14/transforms/45c9c1b14ae9d0877dd95874bd269bbf/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /home/wander/.gradle/caches/8.14/transforms/a50cbaa4403b6457ec898759340b0176/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /home/wander/.gradle/caches/8.14/transforms/a50cbaa4403b6457ec898759340b0176/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /home/wander/.gradle/caches/8.14/transforms/f39e625de4889deaaae70d741716d771/transformed/play-services-stats-17.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /home/wander/.gradle/caches/8.14/transforms/f39e625de4889deaaae70d741716d771/transformed/play-services-stats-17.0.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/wander/.gradle/caches/8.14/transforms/99bc94cdd999475f662067c38079abfe/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/wander/.gradle/caches/8.14/transforms/99bc94cdd999475f662067c38079abfe/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/wander/.gradle/caches/8.14/transforms/6244d233c0342b624601afa03e1c80af/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/wander/.gradle/caches/8.14/transforms/6244d233c0342b624601afa03e1c80af/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/wander/.gradle/caches/8.14/transforms/316abdea6375ae398ffca44207b6154b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/wander/.gradle/caches/8.14/transforms/316abdea6375ae398ffca44207b6154b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/94e7d954760e6b180273943093b1737d/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/94e7d954760e6b180273943093b1737d/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/wander/.gradle/caches/8.14/transforms/2051d17823c32e483821a7ef494497dc/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/wander/.gradle/caches/8.14/transforms/2051d17823c32e483821a7ef494497dc/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/wander/.gradle/caches/8.14/transforms/c0f47a00456ac96d1fbd15bcf67675ce/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/wander/.gradle/caches/8.14/transforms/c0f47a00456ac96d1fbd15bcf67675ce/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/wander/.gradle/caches/8.14/transforms/dcbf10b42be26b9e9f14a24788d105b5/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/wander/.gradle/caches/8.14/transforms/dcbf10b42be26b9e9f14a24788d105b5/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/a63579d640f6c5661ae6c0b8f109f46d/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/a63579d640f6c5661ae6c0b8f109f46d/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/862ca2fcca17600a84e3db46d643af04/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/862ca2fcca17600a84e3db46d643af04/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/b754bb537bd33cf210a6b96760abe1f1/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/b754bb537bd33cf210a6b96760abe1f1/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/3f058711ffc7938dbf8199fa00c55adb/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/3f058711ffc7938dbf8199fa00c55adb/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/9f5d7fb7689bf7935964bd6b70d9b66d/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/9f5d7fb7689bf7935964bd6b70d9b66d/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/2e78e3c3812b3f7693a805de453d9d5e/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/2e78e3c3812b3f7693a805de453d9d5e/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/2bdd8119956033997988ae515ebbf93c/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/2bdd8119956033997988ae515ebbf93c/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/d62f748c464ed0d51eaf94ae0d420080/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/d62f748c464ed0d51eaf94ae0d420080/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/fce03ec3045c5245d761b02cba20cb30/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/fce03ec3045c5245d761b02cba20cb30/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/1aa0ef9250e28cb6b3d049d1a56e2e10/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/1aa0ef9250e28cb6b3d049d1a56e2e10/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/a35d283387c625486f0ffa75210a5225/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/a35d283387c625486f0ffa75210a5225/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/7347af0da857974708a876e0b9651246/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/7347af0da857974708a876e0b9651246/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/wander/.gradle/caches/8.14/transforms/1a4800ee918264f2884140b17c4e901f/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/wander/.gradle/caches/8.14/transforms/1a4800ee918264f2884140b17c4e901f/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/wander/.gradle/caches/8.14/transforms/2c580aee1a326b10eb411ddd20047c35/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/wander/.gradle/caches/8.14/transforms/2c580aee1a326b10eb411ddd20047c35/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/56e83363e52ae7dc8f8e7276b5b1d4fa/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/56e83363e52ae7dc8f8e7276b5b1d4fa/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/wander/.gradle/caches/8.14/transforms/e6b76b2eed7ef1a5733183a495911832/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/wander/.gradle/caches/8.14/transforms/e6b76b2eed7ef1a5733183a495911832/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/20c6c2e845eea72987f8187701019b73/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/20c6c2e845eea72987f8187701019b73/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/5ae510c1ca95ad34f09a29a81b4c7976/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/5ae510c1ca95ad34f09a29a81b4c7976/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/wander/.gradle/caches/8.14/transforms/15ff2b351e336d5e9feb16f1b485bbfe/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/wander/.gradle/caches/8.14/transforms/15ff2b351e336d5e9feb16f1b485bbfe/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/wander/.gradle/caches/8.14/transforms/63cd9fda415c330a12c743948bf86bc5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/wander/.gradle/caches/8.14/transforms/63cd9fda415c330a12c743948bf86bc5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/wander/.gradle/caches/8.14/transforms/c0deab2d0392a4c17616b2a40e68c1ff/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/wander/.gradle/caches/8.14/transforms/c0deab2d0392a4c17616b2a40e68c1ff/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/474dadeeba6880d77fa1a693904f5070/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/474dadeeba6880d77fa1a693904f5070/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/d496484195ccb215dd51a20545251661/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/d496484195ccb215dd51a20545251661/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/wander/.gradle/caches/8.14/transforms/297b4d4d30df6af1a6983317b9f045ca/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/wander/.gradle/caches/8.14/transforms/297b4d4d30df6af1a6983317b9f045ca/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.patrykandpatrick.vico:core:1.13.1] /home/wander/.gradle/caches/8.14/transforms/85876d62b8f47c8352822ceccf2a20b3/transformed/core-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [com.patrykandpatrick.vico:core:1.13.1] /home/wander/.gradle/caches/8.14/transforms/85876d62b8f47c8352822ceccf2a20b3/transformed/core-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /home/wander/.gradle/caches/8.14/transforms/78ebc95fea60fa804afd38218da3ab50/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /home/wander/.gradle/caches/8.14/transforms/78ebc95fea60fa804afd38218da3ab50/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /home/wander/.gradle/caches/8.14/transforms/efd6c6a018527babd0e1c2be3ecb5009/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /home/wander/.gradle/caches/8.14/transforms/efd6c6a018527babd0e1c2be3ecb5009/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /home/wander/.gradle/caches/8.14/transforms/eea066430b43cf03928ce8f9a42cf839/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /home/wander/.gradle/caches/8.14/transforms/eea066430b43cf03928ce8f9a42cf839/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] /home/wander/.gradle/caches/8.14/transforms/b2484d697c2062eccbb7b14d0e4fb3bf/transformed/firebase-installations-interop-17.1.1/AndroidManifest.xml:17:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] /home/wander/.gradle/caches/8.14/transforms/b2484d697c2062eccbb7b14d0e4fb3bf/transformed/firebase-installations-interop-17.1.1/AndroidManifest.xml:17:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] /home/wander/.gradle/caches/8.14/transforms/d5e8c30f75ab8f61b6690c085ebce51c/transformed/play-services-tasks-18.1.0/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] /home/wander/.gradle/caches/8.14/transforms/d5e8c30f75ab8f61b6690c085ebce51c/transformed/play-services-tasks-18.1.0/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] /home/wander/.gradle/caches/8.14/transforms/15c2c3931af879edc0c219857f377008/transformed/play-services-basement-18.3.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] /home/wander/.gradle/caches/8.14/transforms/15c2c3931af879edc0c219857f377008/transformed/play-services-basement-18.3.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.5.1] /home/wander/.gradle/caches/8.14/transforms/9ab9fbe8fd9a0a6d916691b1958e886c/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /home/wander/.gradle/caches/8.14/transforms/9ab9fbe8fd9a0a6d916691b1958e886c/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/wander/.gradle/caches/8.14/transforms/c30714a54c35aab06a7da4683fbbe55a/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/wander/.gradle/caches/8.14/transforms/c30714a54c35aab06a7da4683fbbe55a/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/wander/.gradle/caches/8.14/transforms/cf0473ab65cbfdb26448c26d57b42c83/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/wander/.gradle/caches/8.14/transforms/cf0473ab65cbfdb26448c26d57b42c83/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/abcba166e9e840125e8edc7b66a6fb80/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/abcba166e9e840125e8edc7b66a6fb80/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/39a19aae842024bd6b0a3a358b517d2f/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/wander/.gradle/caches/8.14/transforms/39a19aae842024bd6b0a3a358b517d2f/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/1b0b244b90b0ce3f302a659497a7367f/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/1b0b244b90b0ce3f302a659497a7367f/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/4f522c4b5dd90270aa39416117c55ae6/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/4f522c4b5dd90270aa39416117c55ae6/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/ad0b3b08bfb4f12d74de202713a93fca/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/ad0b3b08bfb4f12d74de202713a93fca/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/0385fecbfe32c077da9dfaee6d889a3c/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/0385fecbfe32c077da9dfaee6d889a3c/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /home/wander/.gradle/caches/8.14/transforms/e9c55289223e0c130ed9225a478966f3/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /home/wander/.gradle/caches/8.14/transforms/e9c55289223e0c130ed9225a478966f3/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /home/wander/.gradle/caches/8.14/transforms/34f59586a2cb4463de7f4fe19bd07b0f/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /home/wander/.gradle/caches/8.14/transforms/34f59586a2cb4463de7f4fe19bd07b0f/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.3] /home/wander/.gradle/caches/8.14/transforms/f73cec6f01316d75e4ea53358cd25c61/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] /home/wander/.gradle/caches/8.14/transforms/f73cec6f01316d75e4ea53358cd25c61/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/wander/.gradle/caches/8.14/transforms/4ee392c28eb0f814050287b5ba761577/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/wander/.gradle/caches/8.14/transforms/4ee392c28eb0f814050287b5ba761577/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/wander/.gradle/caches/8.14/transforms/2f6774a80095ef7eb507092b4c1abd54/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/wander/.gradle/caches/8.14/transforms/2f6774a80095ef7eb507092b4c1abd54/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/wander/.gradle/caches/8.14/transforms/9ef445b6539fb7415b0f2d01394b4573/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/wander/.gradle/caches/8.14/transforms/9ef445b6539fb7415b0f2d01394b4573/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/wander/.gradle/caches/8.14/transforms/cf6e3725a7b27e03b68448a473639d0e/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/wander/.gradle/caches/8.14/transforms/cf6e3725a7b27e03b68448a473639d0e/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/wander/.gradle/caches/8.14/transforms/3a5a46eef8b6ce886cb74a75ed4354fe/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/wander/.gradle/caches/8.14/transforms/3a5a46eef8b6ce886cb74a75ed4354fe/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/wander/.gradle/caches/8.14/transforms/70232bc26e0b421a04b513f4130c5b24/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/wander/.gradle/caches/8.14/transforms/70232bc26e0b421a04b513f4130c5b24/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/wander/.gradle/caches/8.14/transforms/26cde27d3e59b0b6ad578418e9757dbf/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/wander/.gradle/caches/8.14/transforms/26cde27d3e59b0b6ad578418e9757dbf/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/wander/.gradle/caches/8.14/transforms/f515ba87ecbe935f7fbeb6ed07dba254/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/wander/.gradle/caches/8.14/transforms/f515ba87ecbe935f7fbeb6ed07dba254/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.15.0] /home/wander/.gradle/caches/8.14/transforms/e9eb006600d526ab140a7778f8c5150b/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] /home/wander/.gradle/caches/8.14/transforms/e9eb006600d526ab140a7778f8c5150b/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/wander/.gradle/caches/8.14/transforms/61d52c01f3852099e99cdf21b0b4a143/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/wander/.gradle/caches/8.14/transforms/61d52c01f3852099e99cdf21b0b4a143/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/wander/.gradle/caches/8.14/transforms/54f6c6d1943a6393e60bf04e134321b2/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/wander/.gradle/caches/8.14/transforms/54f6c6d1943a6393e60bf04e134321b2/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/wander/.gradle/caches/8.14/transforms/bf3e2a4a7392714bfae69dc86efcb024/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/wander/.gradle/caches/8.14/transforms/bf3e2a4a7392714bfae69dc86efcb024/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/wander/.gradle/caches/8.14/transforms/0929e77b9f5152a77de5d89f3193a722/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/wander/.gradle/caches/8.14/transforms/0929e77b9f5152a77de5d89f3193a722/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/wander/.gradle/caches/8.14/transforms/054996976096af3790428c6a5207094f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/wander/.gradle/caches/8.14/transforms/054996976096af3790428c6a5207094f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /home/wander/.gradle/caches/8.14/transforms/33b5534798f198ba206ec7f5a14bdcb0/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /home/wander/.gradle/caches/8.14/transforms/33b5534798f198ba206ec7f5a14bdcb0/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/wander/.gradle/caches/8.14/transforms/a3f37af424071053362f9270181f07dc/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/wander/.gradle/caches/8.14/transforms/a3f37af424071053362f9270181f07dc/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/wander/.gradle/caches/8.14/transforms/e67cf6b6ca854680d8c7694a110391ab/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/wander/.gradle/caches/8.14/transforms/e67cf6b6ca854680d8c7694a110391ab/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/wander/.gradle/caches/8.14/transforms/54759b71a781b476480a1ecd37409166/transformed/firebase-components-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/wander/.gradle/caches/8.14/transforms/54759b71a781b476480a1ecd37409166/transformed/firebase-components-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/wander/.gradle/caches/8.14/transforms/40e6e1bf40e4e5ee5ea7492be16e2035/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/wander/.gradle/caches/8.14/transforms/40e6e1bf40e4e5ee5ea7492be16e2035/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /home/wander/.gradle/caches/8.14/transforms/4a0069d99b973438c2b62b3873366ced/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /home/wander/.gradle/caches/8.14/transforms/4a0069d99b973438c2b62b3873366ced/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /home/wander/.gradle/caches/8.14/transforms/9424bbb87ad1ad8817d8688c776c8e9d/transformed/firebase-encoders-json-18.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /home/wander/.gradle/caches/8.14/transforms/9424bbb87ad1ad8817d8688c776c8e9d/transformed/firebase-encoders-json-18.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] /home/wander/.gradle/caches/8.14/transforms/f4c74a25ff9f98e9b543161671ddff73/transformed/transport-api-3.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] /home/wander/.gradle/caches/8.14/transforms/f4c74a25ff9f98e9b543161671ddff73/transformed/transport-api-3.1.0/AndroidManifest.xml:18:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/wander/.gradle/caches/8.14/transforms/556edf3a36b8d55861d8f14778b356e9/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/wander/.gradle/caches/8.14/transforms/556edf3a36b8d55861d8f14778b356e9/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/wander/.gradle/caches/8.14/transforms/1474905b95d3096e33e72b05f2bd1f46/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/wander/.gradle/caches/8.14/transforms/1474905b95d3096e33e72b05f2bd1f46/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/wander/.gradle/caches/8.14/transforms/008858ace7dcde5862a57afc65bafcc7/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/wander/.gradle/caches/8.14/transforms/008858ace7dcde5862a57afc65bafcc7/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/wander/.gradle/caches/8.14/transforms/b55ac577b8c848be83d6d90a1f0a3747/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/wander/.gradle/caches/8.14/transforms/b55ac577b8c848be83d6d90a1f0a3747/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:dagger-lint-aar:2.52] /home/wander/.gradle/caches/8.14/transforms/511bb617eeda4064638d94caf412508d/transformed/dagger-lint-aar-2.52/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.52] /home/wander/.gradle/caches/8.14/transforms/511bb617eeda4064638d94caf412508d/transformed/dagger-lint-aar-2.52/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/wander/Documents/Projetos-Pessoais/Thoth-System/app/app/src/main/AndroidManifest.xml
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.3.4] /home/wander/.gradle/caches/8.14/transforms/b13e9298dd10f0070fa8b24c11959a7b/transformed/camera-core-1.3.4/AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.3.4] /home/wander/.gradle/caches/8.14/transforms/b13e9298dd10f0070fa8b24c11959a7b/transformed/camera-core-1.3.4/AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/wander/.gradle/caches/8.14/transforms/92d25e120df7192e494edc83cfec7d7e/transformed/camera-camera2-1.3.4/AndroidManifest.xml:31:17-103
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-messaging-ktx:24.1.0] /home/wander/.gradle/caches/8.14/transforms/33bd8f0bd6026e6d0b63ab0f43ff4319/transformed/firebase-messaging-ktx-24.1.0/AndroidManifest.xml:23:9-29:19
+MERGED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:54:9-63:19
+MERGED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:54:9-63:19
+MERGED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/wander/.gradle/caches/8.14/transforms/590e3cae0441a382bfccc8be515c6176/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/wander/.gradle/caches/8.14/transforms/590e3cae0441a382bfccc8be515c6176/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /home/wander/.gradle/caches/8.14/transforms/4a0069d99b973438c2b62b3873366ced/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:22:9-28:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /home/wander/.gradle/caches/8.14/transforms/4a0069d99b973438c2b62b3873366ced/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:22:9-28:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-messaging-ktx:24.1.0] /home/wander/.gradle/caches/8.14/transforms/33bd8f0bd6026e6d0b63ab0f43ff4319/transformed/firebase-messaging-ktx-24.1.0/AndroidManifest.xml:25:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging-ktx:24.1.0] /home/wander/.gradle/caches/8.14/transforms/33bd8f0bd6026e6d0b63ab0f43ff4319/transformed/firebase-messaging-ktx-24.1.0/AndroidManifest.xml:24:13-84
+meta-data#com.google.firebase.components:com.google.firebase.messaging.ktx.FirebaseMessagingLegacyRegistrar
+ADDED from [com.google.firebase:firebase-messaging-ktx:24.1.0] /home/wander/.gradle/caches/8.14/transforms/33bd8f0bd6026e6d0b63ab0f43ff4319/transformed/firebase-messaging-ktx-24.1.0/AndroidManifest.xml:26:13-28:85
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging-ktx:24.1.0] /home/wander/.gradle/caches/8.14/transforms/33bd8f0bd6026e6d0b63ab0f43ff4319/transformed/firebase-messaging-ktx-24.1.0/AndroidManifest.xml:28:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging-ktx:24.1.0] /home/wander/.gradle/caches/8.14/transforms/33bd8f0bd6026e6d0b63ab0f43ff4319/transformed/firebase-messaging-ktx-24.1.0/AndroidManifest.xml:27:17-129
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:22:5-79
+MERGED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /home/wander/.gradle/caches/8.14/transforms/a50cbaa4403b6457ec898759340b0176/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /home/wander/.gradle/caches/8.14/transforms/a50cbaa4403b6457ec898759340b0176/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:22:22-76
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /home/wander/.gradle/caches/8.14/transforms/a50cbaa4403b6457ec898759340b0176/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:9:5-68
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /home/wander/.gradle/caches/8.14/transforms/a50cbaa4403b6457ec898759340b0176/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:9:5-68
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:24:22-65
+uses-permission#com.google.android.c2dm.permission.RECEIVE
+ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:26:5-82
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /home/wander/.gradle/caches/8.14/transforms/a50cbaa4403b6457ec898759340b0176/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:11:5-82
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /home/wander/.gradle/caches/8.14/transforms/a50cbaa4403b6457ec898759340b0176/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:11:5-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:26:22-79
+receiver#com.google.firebase.iid.FirebaseInstanceIdReceiver
+ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:29:9-40:20
+	android:exported
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:31:13-36
+	android:permission
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:32:13-73
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:30:13-78
+intent-filter#action:name:com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:33:13-35:29
+action#com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:34:17-81
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:34:25-78
+meta-data#com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED
+ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:37:13-39:40
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:39:17-37
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:38:17-92
+service#com.google.firebase.messaging.FirebaseMessagingService
+ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:46:9-53:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:49:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:48:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:47:13-82
+meta-data#com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar
+ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:57:13-59:85
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:59:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:58:17-122
+meta-data#com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar
+ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:60:13-62:85
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:62:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:24.1.0] /home/wander/.gradle/caches/8.14/transforms/db30b67f43e4f18b3ff85a75334ee049/transformed/firebase-messaging-24.1.0/AndroidManifest.xml:61:17-119
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/wander/.gradle/caches/8.14/transforms/2da6fbc829dc32825b0098676ba673d0/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/wander/.gradle/caches/8.14/transforms/2da6fbc829dc32825b0098676ba673d0/transformed/play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/wander/.gradle/caches/8.14/transforms/2da6fbc829dc32825b0098676ba673d0/transformed/play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/wander/.gradle/caches/8.14/transforms/2da6fbc829dc32825b0098676ba673d0/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar
+ADDED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:15:13-17:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:17:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:16:17-130
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar
+ADDED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:18:13-20:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:20:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:18.0.0] /home/wander/.gradle/caches/8.14/transforms/d227fff4789a159e2f9bcc58a494a516/transformed/firebase-installations-18.0.0/AndroidManifest.xml:19:17-127
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/wander/.gradle/caches/8.14/transforms/590e3cae0441a382bfccc8be515c6176/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/wander/.gradle/caches/8.14/transforms/590e3cae0441a382bfccc8be515c6176/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/wander/.gradle/caches/8.14/transforms/590e3cae0441a382bfccc8be515c6176/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/wander/.gradle/caches/8.14/transforms/30389a8d5040d922943dde334f83c095/transformed/firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /home/wander/.gradle/caches/8.14/transforms/99bc94cdd999475f662067c38079abfe/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/wander/.gradle/caches/8.14/transforms/99bc94cdd999475f662067c38079abfe/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/wander/.gradle/caches/8.14/transforms/99bc94cdd999475f662067c38079abfe/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/wander/.gradle/caches/8.14/transforms/99bc94cdd999475f662067c38079abfe/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/wander/.gradle/caches/8.14/transforms/99bc94cdd999475f662067c38079abfe/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/wander/.gradle/caches/8.14/transforms/2c580aee1a326b10eb411ddd20047c35/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/wander/.gradle/caches/8.14/transforms/2c580aee1a326b10eb411ddd20047c35/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/wander/.gradle/caches/8.14/transforms/054996976096af3790428c6a5207094f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/wander/.gradle/caches/8.14/transforms/054996976096af3790428c6a5207094f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/wander/.gradle/caches/8.14/transforms/edfa2504f594962da98effdab8582962/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/wander/.gradle/caches/8.14/transforms/2c580aee1a326b10eb411ddd20047c35/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/wander/.gradle/caches/8.14/transforms/2c580aee1a326b10eb411ddd20047c35/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/wander/.gradle/caches/8.14/transforms/2c580aee1a326b10eb411ddd20047c35/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.3.0] /home/wander/.gradle/caches/8.14/transforms/15c2c3931af879edc0c219857f377008/transformed/play-services-basement-18.3.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] /home/wander/.gradle/caches/8.14/transforms/15c2c3931af879edc0c219857f377008/transformed/play-services-basement-18.3.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] /home/wander/.gradle/caches/8.14/transforms/15c2c3931af879edc0c219857f377008/transformed/play-services-basement-18.3.0/AndroidManifest.xml:22:13-58
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/0385fecbfe32c077da9dfaee6d889a3c/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/0385fecbfe32c077da9dfaee6d889a3c/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.5] /home/wander/.gradle/caches/8.14/transforms/0385fecbfe32c077da9dfaee6d889a3c/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+permission#com.thoth.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+uses-permission#com.thoth.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /home/wander/.gradle/caches/8.14/transforms/d49b61ad5bd8e645e3d5f0475d1393a0/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/wander/.gradle/caches/8.14/transforms/4912f48ede7446a142071b513b73244f/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+meta-data#com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar
+ADDED from [com.google.firebase:firebase-datatransport:18.2.0] /home/wander/.gradle/caches/8.14/transforms/4a0069d99b973438c2b62b3873366ced/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:25:13-27:85
+	android:value
+		ADDED from [com.google.firebase:firebase-datatransport:18.2.0] /home/wander/.gradle/caches/8.14/transforms/4a0069d99b973438c2b62b3873366ced/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:27:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-datatransport:18.2.0] /home/wander/.gradle/caches/8.14/transforms/4a0069d99b973438c2b62b3873366ced/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:26:17-115
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:28:9-34:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:29:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:31:13-33:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:33:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /home/wander/.gradle/caches/8.14/transforms/9ca125642c7712efc67a56efe1ec1178/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:32:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /home/wander/.gradle/caches/8.14/transforms/c1d7ebc1447e3cc23a357649f0f55e96/transformed/transport-runtime-3.1.9/AndroidManifest.xml:33:13-132
