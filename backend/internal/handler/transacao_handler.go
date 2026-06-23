@@ -71,6 +71,8 @@ func (h *TransacaoHandler) Listar(c *gin.Context) {
 			c.JSON(http.StatusBadRequest, gin.H{"error": "formato de data inválido, use YYYY-MM-DD"})
 			return
 		}
+		// inclui o dia inteiro até 23:59:59
+		fim = fim.Add(23*time.Hour + 59*time.Minute + 59*time.Second)
 
 		transacoes, err := h.service.BuscarPorPeriodo(usuarioID, inicio, fim)
 		if err != nil {

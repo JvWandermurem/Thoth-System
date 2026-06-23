@@ -17,11 +17,21 @@ func NewSaldoService(saldoRepo ISaldoRepository, transacaoRepo ITransacaoReposit
 }
 
 func (s *SaldoService) Criar(usuarioID uint, input dto.CriarSaldoInput) (*model.SaldoInicial, error) {
+	ref, err := input.ParseReferencia()
+	if err != nil {
+		return nil, err
+	}
+	// Upsert: atualiza se já existir saldo para este banco/mês
+	existing, err := s.saldoRepo.BuscarPorUsuarioBancoReferencia(usuarioID, input.BancoID, ref)
+	if err == nil && existing.ID > 0 {
+		existing.Valor = input.Valor
+		return existing, s.saldoRepo.Atualizar(existing)
+	}
 	saldo := &model.SaldoInicial{
 		UsuarioID:  usuarioID,
 		BancoID:    input.BancoID,
 		Valor:      input.Valor,
-		Referencia: input.Referencia,
+		Referencia: ref,
 	}
 	return saldo, s.saldoRepo.Criar(saldo)
 }

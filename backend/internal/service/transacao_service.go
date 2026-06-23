@@ -37,6 +37,7 @@ type geminiParseResult struct {
 	Categoria      string  `json:"categoria"`
 	IsInvestimento bool    `json:"is_investimento"`
 	Data           string  `json:"data"`
+	TextoOriginal  string  `json:"texto_original"`
 }
 
 func (s *TransacaoService) ParseTexto(texto string) (*dto.ParseTransacaoResponse, error) {
@@ -87,7 +88,7 @@ func (s *TransacaoService) ParseTexto(texto string) (*dto.ParseTransacaoResponse
 			Tipo:           p.Tipo,
 			IsInvestimento: p.IsInvestimento,
 			Data:           data,
-			TextoOriginal:  texto,
+			TextoOriginal:  p.TextoOriginal,
 		})
 	}
 
