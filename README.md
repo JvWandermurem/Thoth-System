@@ -127,7 +127,13 @@ O app tem dois tipos de notificação:
 
 <video src="./assets/videoDemonstrativo.mp4" controls width="700"></video>
 
-> Se o vídeo não abrir inline, acesse o arquivo diretamente: [`assets/videoDemonstrativo.mp4`](./assets/videoDemonstrativo.mp4)
+> Se o vídeo não abrir inline: [assistir no Google Drive](https://drive.google.com/file/d/1kZKfMmyIShnO3Vv4enAYvw5pLaf--yWW/view?usp=sharing)
+
+---
+
+## Diagrama Entidade-Relacionamento
+
+O arquivo [`assets/erd_thoth_final.html`](./assets/erd_thoth_final.html) contém o ERD completo do banco de dados. É um HTML auto-contido — basta abrir no navegador, sem instalar nada.
 
 ---
 
