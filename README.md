@@ -133,7 +133,7 @@ O app tem dois tipos de notificação:
 
 ## Diagrama Entidade-Relacionamento
 
-O arquivo [`assets/erd_thoth_final.html`](./assets/erd_thoth_final.html) contém o ERD completo do banco de dados. É um HTML auto-contido — basta abrir no navegador, sem instalar nada.
+![ERD Thoth](./assets/thoth-erd.svg)
 
 ---
 
