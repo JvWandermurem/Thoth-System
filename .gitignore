@@ -1,0 +1,14 @@
+# Terraform — NUNCA commitar esses arquivos
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# Credenciais
+*.pem
+*.key
+.env
+
+# OS
+.DS_Store

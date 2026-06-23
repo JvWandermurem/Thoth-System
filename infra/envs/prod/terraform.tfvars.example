@@ -1,0 +1,8 @@
+# infra/envs/prod/terraform.tfvars.example
+
+
+tenancy_ocid     = "ocid1.tenancy.oc1..example"
+user_ocid        = "ocid1.user.oc1..example"
+fingerprint      = "xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx"
+private_key_path = "~/.oci/oci_key_private.pem"
+region           = "sa-saopaulo-1"
