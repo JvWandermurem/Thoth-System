@@ -37,3 +37,12 @@ func (s *InvestimentoService) AtualizarPercentualCDI(id uint, input dto.Atualiza
 	investimento.PercentualCDI = input.PercentualCDI
 	return investimento, s.repo.Atualizar(investimento)
 }
+
+func (s *InvestimentoService) Desativar(id uint) error {
+	investimento, err := s.repo.BuscarPorID(id)
+	if err != nil {
+		return err
+	}
+	investimento.Ativo = false
+	return s.repo.Atualizar(investimento)
+}

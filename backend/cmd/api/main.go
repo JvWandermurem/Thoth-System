@@ -17,10 +17,9 @@ import (
 	"github.com/JvWandermurem/thoth-api/internal/service"
 
 	_ "github.com/JvWandermurem/thoth-api/docs" // gerado pelo swag
-    ginSwagger "github.com/swaggo/gin-swagger"
-    swaggerFiles "github.com/swaggo/files"
+	ginSwagger "github.com/swaggo/gin-swagger"
+	swaggerFiles "github.com/swaggo/files"
 )
-
 
 // @title           Thoth API
 // @version         1.0
@@ -66,6 +65,7 @@ func main() {
 
 	// Services
 	authService := service.NewAuthService(usuarioRepo)
+	usuarioService := service.NewUsuarioService(usuarioRepo)
 	transacaoService := service.NewTransacaoService(transacaoRepo, bancoRepo, categoriaRepo, geminiClient)
 	investimentoService := service.NewInvestimentoService(investimentoRepo)
 	indicadorService := service.NewIndicadorService(bcbClient, awesomeClient)
@@ -76,19 +76,20 @@ func main() {
 
 	// Handlers
 	authHandler := handler.NewAuthHandler(authService)
+	usuarioHandler := handler.NewUsuarioHandler(usuarioService)
 	transacaoHandler := handler.NewTransacaoHandler(transacaoService)
 	investimentoHandler := handler.NewInvestimentoHandler(investimentoService)
 	indicadorHandler := handler.NewIndicadorHandler(indicadorService)
 	saldoHandler := handler.NewSaldoHandler(saldoService)
 	bancoHandler := handler.NewBancoHandler(bancoService)
 	categoriaHandler := handler.NewCategoriaHandler(categoriaService)
-
-	
+	resumoHandler := handler.NewResumoHandler(resumoService, usuarioService)
 
 	// Inicia o cron do resumo semanal
 	resumoService.IniciarCron()
 
 	r := gin.Default()
+	r.GET("/swagger/*any", ginSwagger.WrapHandler(swaggerFiles.Handler))
 	router.Setup(r,
 		authHandler,
 		transacaoHandler,
@@ -97,11 +98,12 @@ func main() {
 		saldoHandler,
 		bancoHandler,
 		categoriaHandler,
+		usuarioHandler,
+		resumoHandler,
 	)
 
 	port := os.Getenv("PORT")
 	log.Printf("Servidor rodando na porta %s", port)
-	r.GET("/swagger/*any", ginSwagger.WrapHandler(swaggerFiles.Handler))
 	if err := r.Run(":" + port); err != nil {
 		log.Fatal("Erro ao subir servidor: ", err)
 	}

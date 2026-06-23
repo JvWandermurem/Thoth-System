@@ -11,6 +11,7 @@ type IUsuarioRepository interface {
 	Criar(usuario *model.Usuario) error
 	BuscarPorEmail(email string) (*model.Usuario, error)
 	BuscarPorID(id uint) (*model.Usuario, error)
+	BuscarTodosAtivos() ([]model.Usuario, error)
 	Atualizar(usuario *model.Usuario) error
 }
 

@@ -45,54 +45,54 @@ func (s *TransacaoService) ParseTexto(texto string) (*dto.ParseTransacaoResponse
 		return nil, fmt.Errorf("erro ao chamar Gemini: %w", err)
 	}
 
-	var parsed geminiParseResult
+	var parsed []geminiParseResult
 	if err := json.Unmarshal([]byte(jsonStr), &parsed); err != nil {
 		return nil, fmt.Errorf("erro ao parsear resposta do Gemini: %w", err)
 	}
 
-	// Busca banco pelo código
 	bancos, err := s.bancoRepo.BuscarTodos()
 	if err != nil {
 		return nil, err
 	}
-	var bancoID uint
+	bancoMap := make(map[string]model.Banco, len(bancos))
 	for _, b := range bancos {
-		if b.Codigo == parsed.Banco {
-			bancoID = b.ID
-			break
-		}
+		bancoMap[b.Codigo] = b
 	}
 
-	// Busca categoria pelo código
 	categorias, err := s.categoriaRepo.BuscarTodos()
 	if err != nil {
 		return nil, err
 	}
-	var categoriaID uint
+	categoriaMap := make(map[string]model.Categoria, len(categorias))
 	for _, c := range categorias {
-		if c.Codigo == parsed.Categoria {
-			categoriaID = c.ID
-			break
+		categoriaMap[c.Codigo] = c
+	}
+
+	transacoes := make([]model.Transacao, 0, len(parsed))
+	for _, p := range parsed {
+		banco := bancoMap[p.Banco]
+		categoria := categoriaMap[p.Categoria]
+
+		data, _ := time.Parse(time.RFC3339, p.Data)
+		if data.IsZero() {
+			data = time.Now()
 		}
-	}
 
-	data, _ := time.Parse(time.RFC3339, parsed.Data)
-	if data.IsZero() {
-		data = time.Now()
-	}
-
-	transacao := model.Transacao{
-		BancoID:        bancoID,
-		CategoriaID:    categoriaID,
-		Valor:          parsed.Valor,
-		Tipo:           parsed.Tipo,
-		IsInvestimento: parsed.IsInvestimento,
-		Data:           data,
-		TextoOriginal:  texto,
+		transacoes = append(transacoes, model.Transacao{
+			BancoID:        banco.ID,
+			Banco:          banco,
+			CategoriaID:    categoria.ID,
+			Categoria:      categoria,
+			Valor:          p.Valor,
+			Tipo:           p.Tipo,
+			IsInvestimento: p.IsInvestimento,
+			Data:           data,
+			TextoOriginal:  texto,
+		})
 	}
 
 	return &dto.ParseTransacaoResponse{
-		Transacao:  transacao,
+		Transacoes: transacoes,
 		Confirmado: false,
 	}, nil
 }

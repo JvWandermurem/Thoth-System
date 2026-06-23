@@ -112,7 +112,7 @@ func (h *TransacaoHandler) Deletar(c *gin.Context) {
 	c.JSON(http.StatusOK, gin.H{"message": "transação deletada"})
 }
 
-// @Summary      Parsear texto via IA
+// @Summary      Parsear texto via IA (retorna array de transações)
 // @Tags         transacoes
 // @Security     BearerAuth
 // @Accept       json
@@ -120,6 +120,7 @@ func (h *TransacaoHandler) Deletar(c *gin.Context) {
 // @Param        input  body      dto.ParseTransacaoInput    true  "Texto do usuário"
 // @Success      200    {object}  dto.ParseTransacaoResponse
 // @Failure      400    {object}  map[string]string
+// @Failure      500    {object}  map[string]string
 // @Router       /transacoes/parse [post]
 func (h *TransacaoHandler) ParseTexto(c *gin.Context) {
 	var input dto.ParseTransacaoInput

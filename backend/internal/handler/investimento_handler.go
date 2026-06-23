@@ -63,6 +63,29 @@ func (h *InvestimentoHandler) Listar(c *gin.Context) {
 	c.JSON(http.StatusOK, investimentos)
 }
 
+// @Summary      Desativar investimento (soft delete)
+// @Tags         investimentos
+// @Security     BearerAuth
+// @Param        id   path      int  true  "ID do investimento"
+// @Success      200  {object}  map[string]string
+// @Failure      400  {object}  map[string]string
+// @Failure      500  {object}  map[string]string
+// @Router       /investimentos/{id} [delete]
+func (h *InvestimentoHandler) Deletar(c *gin.Context) {
+	var id uint
+	if _, err := fmt.Sscanf(c.Param("id"), "%d", &id); err != nil {
+		c.JSON(http.StatusBadRequest, gin.H{"error": "id inválido"})
+		return
+	}
+
+	if err := h.service.Desativar(id); err != nil {
+		c.JSON(http.StatusInternalServerError, gin.H{"error": err.Error()})
+		return
+	}
+
+	c.JSON(http.StatusOK, gin.H{"message": "investimento desativado"})
+}
+
 // @Summary      Atualizar % CDI do investimento
 // @Tags         investimentos
 // @Security     BearerAuth

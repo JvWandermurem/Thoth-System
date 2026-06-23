@@ -1,0 +1,63 @@
+name: Deploy
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  # ── Job 1: build e push da imagem Docker para GHCR ─────────────────────────
+  build-and-push:
+    name: Build & Push Docker image
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push
+        uses: docker/build-push-action@v5
+        with:
+          context: ./backend
+          push: true
+          tags: |
+            ghcr.io/jvwandermurem/thoth-system:latest
+            ghcr.io/jvwandermurem/thoth-system:${{ github.sha }}
+
+  # ── Job 2: deploy na VM via SSH ─────────────────────────────────────────────
+  deploy:
+    name: Deploy to GCP VM
+    needs: build-and-push
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1
+        with:
+          host: 34.95.195.43
+          username: ubuntu
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          script: |
+            set -e
+
+            # Login no GHCR com PAT de leitura de pacotes
+            echo "${{ secrets.GHCR_TOKEN }}" | \
+              docker login ghcr.io -u jvwandermurem --password-stdin
+
+            cd /opt/thoth
+
+            # Puxa imagem nova e reinicia apenas o container da API
+            docker compose pull api
+            docker compose up -d --no-deps --remove-orphans api
+
+            # Remove imagens antigas para liberar espaço
+            docker image prune -f

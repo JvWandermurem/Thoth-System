@@ -29,6 +29,12 @@ func (r *UsuarioRepository) BuscarPorID(id uint) (*model.Usuario, error) {
 	return &usuario, err
 }
 
+func (r *UsuarioRepository) BuscarTodosAtivos() ([]model.Usuario, error) {
+	var usuarios []model.Usuario
+	err := r.db.Where("ativo = true AND telegram_chat_id != ''").Find(&usuarios).Error
+	return usuarios, err
+}
+
 func (r *UsuarioRepository) Atualizar(usuario *model.Usuario) error {
 	return r.db.Save(usuario).Error
 }

@@ -5,9 +5,9 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
-	"log"
 	"net/http"
 	"os"
+	"time"
 )
 
 type GeminiClient struct {
@@ -16,10 +16,8 @@ type GeminiClient struct {
 }
 
 func NewGeminiClient() *GeminiClient {
-	apiKey := os.Getenv("GEMINI_API_KEY")
-	log.Printf("[Gemini] API key carregada: %s...%s", apiKey[:4], apiKey[len(apiKey)-4:])
 	return &GeminiClient{
-		apiKey:     apiKey,
+		apiKey:     os.Getenv("GEMINI_API_KEY"),
 		httpClient: &http.Client{},
 	}
 }
@@ -43,27 +41,41 @@ type geminiResponse struct {
 }
 
 func (c *GeminiClient) ParseTransacao(texto string) (string, error) {
-	log.Printf("[Gemini] Iniciando parse do texto: %q", texto)
+prompt := fmt.Sprintf(`Você é um assistente financeiro brasileiro. O usuário digitou: "%s"
 
-	prompt := fmt.Sprintf(`Você é um assistente financeiro. O usuário digitou: "%s"
-	
-Extraia as informações e retorne APENAS um JSON válido, sem markdown, sem explicações, no formato:
+A data e hora atual é: %s
+
+Extraia TODAS as transações mencionadas e retorne APENAS um array JSON válido, sem markdown, sem explicações.
+
+Formato de cada item:
 {
   "valor": 0.0,
   "tipo": "SAIDA",
-  "banco": "ITAU",
+  "banco": "CAIXA",
   "categoria": "DELIVERY",
   "is_investimento": false,
-  "data": "2006-01-02T15:04:05Z"
+  "data": "2026-06-23T02:00:00Z",
+  "texto_original": "50 reais em pizza"
 }
 
-Regras:
-- tipo: "ENTRADA" para recebimentos/salário, "SAIDA" para gastos
-- banco: um dos valores (ITAU, SANTANDER, BRADESCO, XP, WIZE, IFOOD, CAIXA, BTG, NUBANK)
-- categoria: um dos valores (ALIMENTACAO, TRANSPORTE, DELIVERY, LAZER, SAUDE, EDUCACAO, SALARIO, FREELA, INVESTIMENTO, TRANSFERENCIA, OUTRO)
-- data: use a data atual se não mencionada
-- is_investimento: true apenas se for aporte ou resgate de investimento`, texto)
-
+Regras CRÍTICAS:
+- Retorne SEMPRE um array, mesmo com 1 item: [{...}]
+- tipo: "ENTRADA" para recebimentos, salário, dinheiro encontrado, transferência recebida. "SAIDA" para gastos, compras, pagamentos
+- banco: use APENAS um destes códigos: ITAU, SANTANDER, BRADESCO, XP, WIZE, IFOOD, CAIXA, BTG, NUBANK
+- Se apenas UM banco for mencionado na frase, aplique ele a TODAS as transações
+- Se NENHUM banco for mencionado, use "OUTRO" — NUNCA invente um banco
+- categoria: ALIMENTACAO, TRANSPORTE, DELIVERY, LAZER, SAUDE, EDUCACAO, SALARIO, FREELA, INVESTIMENTO, TRANSFERENCIA, OUTRO
+- data: use SEMPRE a data atual fornecida acima quando não mencionada explicitamente
+- texto_original: apenas o trecho da frase referente àquela transação específica
+- is_investimento: true apenas para aportes ou resgates de investimentos
+- texto_original: um resumo curto e descritivo APENAS daquela transação, máximo 5 palavras. Exemplos:
+  * "pizza" → "Pizza delivery"
+  * "50 reais em compras de mercado" → "Compras de mercado"
+  * "achei 10 reais no chão" → "Dinheiro encontrado"
+  NÃO copie a frase original do usuário.`, 
+    texto,
+    time.Now().UTC().Format(time.RFC3339),
+)
 	body := geminiRequest{
 		Contents: []geminiContent{
 			{Parts: []geminiPart{{Text: prompt}}},
@@ -72,43 +84,37 @@ Regras:
 
 	bodyBytes, err := json.Marshal(body)
 	if err != nil {
-		return "", fmt.Errorf("[Gemini] erro ao serializar request: %w", err)
+		return "", fmt.Errorf("erro ao serializar request Gemini: %w", err)
 	}
 
-url := fmt.Sprintf(
-    "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent?key=%s",
-    c.apiKey,
-)
-	log.Printf("[Gemini] Chamando URL: %s", url[:80]+"...")
+	url := fmt.Sprintf(
+		"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=%s",
+		c.apiKey,
+	)
 
 	resp, err := c.httpClient.Post(url, "application/json", bytes.NewBuffer(bodyBytes))
 	if err != nil {
-		return "", fmt.Errorf("[Gemini] erro na chamada HTTP: %w", err)
+		return "", fmt.Errorf("erro na chamada Gemini: %w", err)
 	}
 	defer resp.Body.Close()
 
-	log.Printf("[Gemini] Status da resposta: %d", resp.StatusCode)
-
 	respBytes, err := io.ReadAll(resp.Body)
 	if err != nil {
-		return "", fmt.Errorf("[Gemini] erro ao ler resposta: %w", err)
+		return "", fmt.Errorf("erro ao ler resposta Gemini: %w", err)
 	}
 
-	log.Printf("[Gemini] Body da resposta: %s", string(respBytes))
+	if resp.StatusCode != http.StatusOK {
+		return "", fmt.Errorf("Gemini retornou status %d: %s", resp.StatusCode, string(respBytes))
+	}
 
 	var geminiResp geminiResponse
 	if err := json.Unmarshal(respBytes, &geminiResp); err != nil {
-		return "", fmt.Errorf("[Gemini] erro ao deserializar resposta: %w", err)
+		return "", fmt.Errorf("erro ao deserializar resposta Gemini: %w", err)
 	}
 
-	log.Printf("[Gemini] Candidatos recebidos: %d", len(geminiResp.Candidates))
-
-	if len(geminiResp.Candidates) == 0 {
+	if len(geminiResp.Candidates) == 0 || len(geminiResp.Candidates[0].Content.Parts) == 0 {
 		return "", fmt.Errorf("resposta vazia do Gemini")
 	}
 
-	result := geminiResp.Candidates[0].Content.Parts[0].Text
-	log.Printf("[Gemini] Resultado: %s", result)
-
-	return result, nil
+	return geminiResp.Candidates[0].Content.Parts[0].Text, nil
 }

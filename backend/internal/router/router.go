@@ -15,6 +15,8 @@ func Setup(
 	saldo *handler.SaldoHandler,
 	banco *handler.BancoHandler,
 	categoria *handler.CategoriaHandler,
+	usuario *handler.UsuarioHandler,
+	resumo *handler.ResumoHandler,
 ) {
 	// Rotas públicas
 	public := r.Group("/api/v1")
@@ -30,21 +32,31 @@ func Setup(
 	private := r.Group("/api/v1")
 	private.Use(middleware.Auth())
 	{
+		// Transações
 		private.POST("/transacoes", transacao.Criar)
 		private.GET("/transacoes", transacao.Listar)
 		private.DELETE("/transacoes/:id", transacao.Deletar)
 		private.POST("/transacoes/parse", transacao.ParseTexto)
 
+		// Investimentos
 		private.POST("/investimentos", investimento.Criar)
 		private.GET("/investimentos", investimento.Listar)
 		private.PUT("/investimentos/:id/cdi", investimento.AtualizarPercentualCDI)
+		private.DELETE("/investimentos/:id", investimento.Deletar)
 
+		// Saldos
 		private.POST("/saldos", saldo.Criar)
 		private.GET("/saldos", saldo.BuscarAtual)
 
+		// Bancos e Categorias (admin)
 		private.POST("/bancos", banco.Criar)
 		private.POST("/categorias", categoria.Criar)
 
-		
+		// Perfil do usuário
+		private.GET("/usuarios/perfil", usuario.BuscarPerfil)
+		private.PUT("/usuarios/perfil", usuario.AtualizarPerfil)
+
+		// Resumo manual
+		private.POST("/resumo/enviar", resumo.Enviar)
 	}
 }

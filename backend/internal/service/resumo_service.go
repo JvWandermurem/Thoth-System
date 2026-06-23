@@ -38,15 +38,24 @@ func (s *ResumoService) IniciarCron() {
 }
 
 func (s *ResumoService) enviarResumoTodos() {
-	// Busca todos os usuários ativos com telegram configurado
-	// Por enquanto envia pro usuário ID 1 como exemplo
-	// TODO: buscar todos os usuários ativos
-	resumo, err := s.GerarResumoSemanal(1)
+	usuarios, err := s.usuarioRepo.BuscarTodosAtivos()
 	if err != nil {
-		log.Println("Erro ao gerar resumo:", err)
+		log.Println("Erro ao buscar usuários ativos:", err)
 		return
 	}
-	log.Println("Resumo gerado:", resumo)
+	for _, u := range usuarios {
+		if err := s.EnviarResumoManual(u.ID, u.TelegramChatID); err != nil {
+			log.Printf("Erro ao enviar resumo para usuário %d: %v\n", u.ID, err)
+		}
+	}
+}
+
+func (s *ResumoService) EnviarResumoManual(usuarioID uint, chatID string) error {
+	resumo, err := s.GerarResumoSemanal(usuarioID)
+	if err != nil {
+		return err
+	}
+	return s.telegram.EnviarMensagem(chatID, resumo)
 }
 
 func (s *ResumoService) GerarResumoSemanal(usuarioID uint) (string, error) {

@@ -1,0 +1,7 @@
+# Antes de usar: registre o domínio em https://www.duckdns.org
+# Crie o subdomínio "thoth-system" e aponte o IP para 34.95.195.43
+# O Caddy obtém o certificado TLS automaticamente via ACME HTTP-01
+
+thoth-system.duckdns.org {
+    reverse_proxy api:8080
+}

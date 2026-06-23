@@ -10,8 +10,8 @@ type ParseTransacaoInput struct {
 }
 
 type ParseTransacaoResponse struct {
-	Transacao model.Transacao `json:"transacao"`
-	Confirmado bool           `json:"confirmado"`
+	Transacoes []model.Transacao `json:"transacoes"`
+	Confirmado bool              `json:"confirmado"`
 }
 
 type CriarTransacaoInput struct {
