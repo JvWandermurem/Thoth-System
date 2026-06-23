@@ -37,6 +37,11 @@
             </intent-filter>
         </service>
 
+        <!-- Lembrete periódico de gastos -->
+        <receiver
+            android:name=".service.LembreteReceiver"
+            android:exported="false" />
+
         <!-- FileProvider for CameraX -->
         <provider
             android:name="androidx.core.content.FileProvider"

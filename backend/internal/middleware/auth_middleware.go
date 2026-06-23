@@ -44,8 +44,12 @@ func Auth() gin.HandlerFunc {
 		}
 
 		// Injeta o usuario_id no contexto pra handlers usarem
-		usuarioID := uint(claims["usuario_id"].(float64))
-		c.Set("usuario_id", usuarioID)
+		uidFloat, ok := claims["usuario_id"].(float64)
+		if !ok || uidFloat <= 0 {
+			c.AbortWithStatusJSON(http.StatusUnauthorized, gin.H{"error": "token malformado"})
+			return
+		}
+		c.Set("usuario_id", uint(uidFloat))
 		c.Next()
 	}
 }

@@ -42,7 +42,10 @@ func (s *SaldoService) BuscarSaldoAtual(usuarioID uint, referencia time.Time) (*
 		return nil, err
 	}
 
-	transacoes, err := s.transacaoRepo.BuscarPorPeriodo(usuarioID, referencia, time.Now())
+	// Usa fim do dia atual para incluir transações com timestamp ligeiramente no futuro
+	agora := time.Now()
+	fimDoDia := time.Date(agora.Year(), agora.Month(), agora.Day(), 23, 59, 59, 0, agora.Location())
+	transacoes, err := s.transacaoRepo.BuscarPorPeriodo(usuarioID, referencia, fimDoDia)
 	if err != nil {
 		return nil, err
 	}

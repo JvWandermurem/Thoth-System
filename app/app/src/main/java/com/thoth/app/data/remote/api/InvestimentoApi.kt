@@ -17,4 +17,7 @@ interface InvestimentoApi {
         @Path("id") id: Int,
         @Body request: AtualizarCdiRequest
     ): InvestimentoDto
+
+    @DELETE("investimentos/{id}")
+    suspend fun deletar(@Path("id") id: Int)
 }

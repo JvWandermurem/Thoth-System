@@ -8,4 +8,5 @@ interface IInvestimentoRepository {
     suspend fun criar(request: CriarInvestimentoRequest): Result<InvestimentoDto>
     suspend fun listar(): Result<List<InvestimentoDto>>
     suspend fun atualizarCdi(id: Int, request: AtualizarCdiRequest): Result<InvestimentoDto>
+    suspend fun deletar(id: Int): Result<Unit>
 }

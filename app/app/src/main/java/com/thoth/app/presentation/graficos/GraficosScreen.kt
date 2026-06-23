@@ -5,6 +5,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -67,6 +68,10 @@ fun GraficosScreen(viewModel: GraficosViewModel = hiltViewModel()) {
             }
         }
 
+        uiState.error?.let {
+            Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
+        }
+
         if (uiState.isLoading) {
             Box(Modifier.fillMaxWidth().height(100.dp), contentAlignment = Alignment.Center) {
                 CircularProgressIndicator()
@@ -101,8 +106,9 @@ fun GraficosScreen(viewModel: GraficosViewModel = hiltViewModel()) {
             // Investimentos
             SectionTitle("Meus Investimentos")
             InvestimentosSection(
-                investimentos    = uiState.investimentos,
-                onAtualizarCdi   = { id, pct -> viewModel.atualizarCdi(id, pct) }
+                investimentos  = uiState.investimentos,
+                onAtualizarCdi = { id, pct -> viewModel.atualizarCdi(id, pct) },
+                onDeletar      = { id -> viewModel.deletarInvestimento(id) }
             )
         }
     }
@@ -166,50 +172,71 @@ private fun BarChartSection(data: List<Pair<String, Float>>) {
 @Composable
 private fun InvestimentosSection(
     investimentos: List<com.thoth.app.data.remote.dto.InvestimentoDto>,
-    onAtualizarCdi: (Int, Double) -> Unit
+    onAtualizarCdi: (Int, Double) -> Unit,
+    onDeletar: (Int) -> Unit
 ) {
     if (investimentos.isEmpty()) {
         Text("Nenhum investimento cadastrado", color = MaterialTheme.colorScheme.outline)
     }
     investimentos.forEach { inv ->
-        InvestimentoRow(inv, onAtualizarCdi)
+        InvestimentoRow(inv, onAtualizarCdi, onDeletar)
     }
 }
 
 @Composable
 private fun InvestimentoRow(
     inv: com.thoth.app.data.remote.dto.InvestimentoDto,
-    onAtualizarCdi: (Int, Double) -> Unit
+    onAtualizarCdi: (Int, Double) -> Unit,
+    onDeletar: (Int) -> Unit
 ) {
-    var editingCdi by remember(inv.id) { mutableStateOf(false) }
-    var cdiText    by remember(inv.id) { mutableStateOf("%.0f".format(inv.percentualCdi)) }
+    var editingCdi    by remember(inv.id) { mutableStateOf(false) }
+    var cdiText       by remember(inv.id) { mutableStateOf("%.0f".format(inv.percentualCdi)) }
+    var confirmDelete by remember(inv.id) { mutableStateOf(false) }
 
     Card(modifier = Modifier.fillMaxWidth()) {
-        Row(
-            modifier              = Modifier.padding(12.dp).fillMaxWidth(),
-            verticalAlignment     = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.SpaceBetween
-        ) {
-            Column(modifier = Modifier.weight(1f)) {
-                Text(inv.nome, style = MaterialTheme.typography.bodyMedium)
-                Text(inv.banco?.nome ?: "", style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.outline)
+        Column(modifier = Modifier.padding(12.dp)) {
+            Row(
+                modifier              = Modifier.fillMaxWidth(),
+                verticalAlignment     = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(inv.nome, style = MaterialTheme.typography.bodyMedium)
+                    Text(inv.banco?.nome ?: "", style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.outline)
+                }
+                if (editingCdi) {
+                    OutlinedTextField(
+                        value         = cdiText,
+                        onValueChange = { cdiText = it },
+                        label         = { Text("% CDI") },
+                        modifier      = Modifier.width(80.dp),
+                        singleLine    = true
+                    )
+                    TextButton(onClick = {
+                        cdiText.toDoubleOrNull()?.let { onAtualizarCdi(inv.id, it) }
+                        editingCdi = false
+                    }) { Text("OK") }
+                } else {
+                    Text("${inv.percentualCdi.toInt()}% CDI", style = MaterialTheme.typography.bodyMedium)
+                    TextButton(onClick = { editingCdi = true }) { Text("Editar") }
+                    IconButton(onClick = { confirmDelete = true }) {
+                        Icon(Icons.Default.Delete, contentDescription = "Remover",
+                            tint = MaterialTheme.colorScheme.error)
+                    }
+                }
             }
-            if (editingCdi) {
-                OutlinedTextField(
-                    value         = cdiText,
-                    onValueChange = { cdiText = it },
-                    label         = { Text("% CDI") },
-                    modifier      = Modifier.width(80.dp),
-                    singleLine    = true
-                )
-                TextButton(onClick = {
-                    cdiText.toDoubleOrNull()?.let { onAtualizarCdi(inv.id, it) }
-                    editingCdi = false
-                }) { Text("OK") }
-            } else {
-                Text("${inv.percentualCdi.toInt()}% CDI", style = MaterialTheme.typography.bodyMedium)
-                TextButton(onClick = { editingCdi = true }) { Text("Editar") }
+            if (confirmDelete) {
+                Row(
+                    modifier              = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.End
+                ) {
+                    TextButton(onClick = { confirmDelete = false }) { Text("Cancelar") }
+                    TextButton(
+                        onClick = { onDeletar(inv.id) },
+                        colors  = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error)
+                    ) { Text("Confirmar exclusão") }
+                }
             }
         }
     }

@@ -92,6 +92,7 @@ class ChatViewModel @Inject constructor(
     fun confirmarTransacoes(transacoes: List<TransacaoDto>, parseResultId: String) {
         viewModelScope.launch {
             var salvas = 0
+            var erros  = 0
             var ultimoId: Int? = null
             transacoes.forEach { t ->
                 transacaoRepository.criar(
@@ -109,13 +110,21 @@ class ChatViewModel @Inject constructor(
                     salvas++
                     ultimoId = it.id
                     transacaoRepository.saveCache(it.toDomain())
+                }.onFailure {
+                    erros++
                 }
+            }
+
+            val msg = when {
+                erros == 0  -> "✅ $salvas transação(ões) salva(s)!"
+                salvas == 0 -> "❌ Falha ao salvar: banco ou categoria não reconhecido pelo sistema."
+                else        -> "✅ $salvas salva(s) | ❌ $erros com erro (banco/categoria não reconhecido)"
             }
 
             _uiState.value = _uiState.value.copy(
                 messages = _uiState.value.messages
                     .filterNot { it is ChatMessage.ParseResult && it.id == parseResultId } +
-                    ChatMessage.System("✅ $salvas transação(ões) salva(s)!"),
+                    ChatMessage.System(msg),
                 lastConfirmedTransacaoId = ultimoId
             )
 

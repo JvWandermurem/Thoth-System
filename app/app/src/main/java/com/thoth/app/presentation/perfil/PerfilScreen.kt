@@ -23,10 +23,6 @@ fun PerfilScreen(
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val context = LocalContext.current
 
-    LaunchedEffect(uiState.successMessage) {
-        if (uiState.successMessage != null) viewModel.clearMessages()
-    }
-
     uiState.successMessage?.let { msg ->
         LaunchedEffect(msg) {
             kotlinx.coroutines.delay(2000)
@@ -95,7 +91,7 @@ fun PerfilScreen(
                 Button(
                     onClick  = { viewModel.salvarPerfil() },
                     modifier = Modifier.fillMaxWidth(),
-                    enabled  = !uiState.isSaving
+                    enabled  = !uiState.isSaving && !uiState.isLoading
                 ) {
                     if (uiState.isSaving) CircularProgressIndicator(Modifier.size(18.dp), strokeWidth = 2.dp)
                     else Text("Salvar")

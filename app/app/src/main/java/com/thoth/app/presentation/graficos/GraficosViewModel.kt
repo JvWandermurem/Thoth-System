@@ -11,9 +11,11 @@ import com.thoth.app.domain.repository.IInvestimentoRepository
 import com.thoth.app.domain.repository.ISaldoRepository
 import com.thoth.app.domain.repository.ITransacaoRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
@@ -44,30 +46,34 @@ class GraficosViewModel @Inject constructor(
     val uiState: StateFlow<GraficosUiState> = _uiState.asStateFlow()
 
     private val fmt = DateTimeFormatter.ofPattern("yyyy-MM-dd")
-
-    init { carregar() }
+    private var loadJob: Job? = null
 
     fun setPeriodo(periodo: Periodo) {
         val hoje = LocalDate.now()
         val (inicio, fim) = when (periodo) {
-            Periodo.SEMANA       -> Pair(hoje.minusDays(6), hoje)
-            Periodo.MES          -> Pair(hoje.withDayOfMonth(1), hoje)
+            Periodo.SEMANA        -> Pair(hoje.minusDays(6), hoje)
+            Periodo.MES           -> Pair(hoje.withDayOfMonth(1), hoje)
             Periodo.PERSONALIZADO -> Pair(_uiState.value.dataInicio, _uiState.value.dataFim)
         }
-        _uiState.value = _uiState.value.copy(periodo = periodo, dataInicio = inicio, dataFim = fim)
+        _uiState.update { it.copy(periodo = periodo, dataInicio = inicio, dataFim = fim) }
         carregar()
     }
 
     fun setDataPersonalizada(inicio: LocalDate, fim: LocalDate) {
-        _uiState.value = _uiState.value.copy(dataInicio = inicio, dataFim = fim)
+        _uiState.update { it.copy(dataInicio = inicio, dataFim = fim) }
         carregar()
     }
 
     fun carregar() {
-        val state = _uiState.value
-        val referencia = state.dataInicio.format(DateTimeFormatter.ofPattern("yyyy-MM-dd"))
-        viewModelScope.launch {
-            _uiState.value = state.copy(isLoading = true, error = null)
+        // Cancela carga anterior para evitar race condition
+        loadJob?.cancel()
+        loadJob = viewModelScope.launch {
+            // Lê estado atual DENTRO da coroutine para evitar snapshot desatualizado
+            val state = _uiState.value
+            val referencia = state.dataInicio.format(fmt)
+
+            _uiState.update { it.copy(isLoading = true, error = null) }
+
             val transResult = transacaoRepository.listar(
                 inicio = state.dataInicio.format(fmt),
                 fim    = state.dataFim.format(fmt)
@@ -75,14 +81,19 @@ class GraficosViewModel @Inject constructor(
             val invResult   = investimentoRepository.listar()
             val saldoResult = saldoRepository.buscarAtual(referencia)
 
-            _uiState.value = _uiState.value.copy(
+            // Agrega erros de todas as fontes para o usuário ver falhas de rede
+            val error = transResult.exceptionOrNull()?.message
+                ?: saldoResult.exceptionOrNull()?.message
+                ?: invResult.exceptionOrNull()?.message
+
+            _uiState.update { it.copy(
                 isLoading     = false,
                 transacoes    = transResult.getOrDefault(emptyList()),
                 investimentos = invResult.getOrDefault(emptyList()),
                 saldos        = saldoResult.getOrNull()?.saldos ?: emptyList(),
                 saldoTotal    = saldoResult.getOrNull()?.total ?: 0.0,
-                error         = transResult.exceptionOrNull()?.message
-            )
+                error         = error
+            ) }
         }
     }
 
@@ -90,11 +101,23 @@ class GraficosViewModel @Inject constructor(
         viewModelScope.launch {
             investimentoRepository.atualizarCdi(id, AtualizarCdiRequest(percentual))
                 .onSuccess { updated ->
-                    _uiState.value = _uiState.value.copy(
-                        investimentos = _uiState.value.investimentos.map {
-                            if (it.id == id) updated else it
-                        }
-                    )
+                    _uiState.update { s -> s.copy(
+                        investimentos = s.investimentos.map { if (it.id == id) updated else it }
+                    ) }
+                }
+        }
+    }
+
+    fun deletarInvestimento(id: Int) {
+        viewModelScope.launch {
+            investimentoRepository.deletar(id)
+                .onSuccess {
+                    _uiState.update { s -> s.copy(
+                        investimentos = s.investimentos.filterNot { it.id == id }
+                    ) }
+                }
+                .onFailure { e ->
+                    _uiState.update { s -> s.copy(error = "Erro ao remover investimento: ${e.message}") }
                 }
         }
     }

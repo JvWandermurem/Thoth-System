@@ -28,26 +28,31 @@ func NewResumoService(
 
 func (s *ResumoService) IniciarCron() {
 	c := cron.New()
-	// Roda todo domingo às 20h
-	c.AddFunc("0 20 * * 0", func() {
-		log.Println("Iniciando envio de resumo semanal...")
-		s.enviarResumoTodos()
+	// Verifica a cada minuto quais usuários devem receber o resumo agora
+	c.AddFunc("* * * * *", func() {
+		agora := time.Now()
+		diaAtual := int(agora.Weekday()) // 0=Dom, 1=Seg, ..., 6=Sáb (igual ao app)
+		horaAtual := agora.Format("15:04")
+
+		usuarios, err := s.usuarioRepo.BuscarTodosAtivos()
+		if err != nil {
+			log.Println("Cron: erro ao buscar usuários:", err)
+			return
+		}
+		for _, u := range usuarios {
+			if u.TelegramChatID == "" {
+				continue
+			}
+			if u.DiaResumo == diaAtual && u.HoraResumo == horaAtual {
+				log.Printf("Cron: enviando resumo para usuário %d (%s)\n", u.ID, u.Nome)
+				if err := s.EnviarResumoManual(u.ID, u.TelegramChatID); err != nil {
+					log.Printf("Cron: erro ao enviar para usuário %d: %v\n", u.ID, err)
+				}
+			}
+		}
 	})
 	c.Start()
-	log.Println("Cron do resumo semanal iniciado")
-}
-
-func (s *ResumoService) enviarResumoTodos() {
-	usuarios, err := s.usuarioRepo.BuscarTodosAtivos()
-	if err != nil {
-		log.Println("Erro ao buscar usuários ativos:", err)
-		return
-	}
-	for _, u := range usuarios {
-		if err := s.EnviarResumoManual(u.ID, u.TelegramChatID); err != nil {
-			log.Printf("Erro ao enviar resumo para usuário %d: %v\n", u.ID, err)
-		}
-	}
+	log.Println("Cron do resumo semanal iniciado (verificação por minuto)")
 }
 
 func (s *ResumoService) EnviarResumoManual(usuarioID uint, chatID string) error {

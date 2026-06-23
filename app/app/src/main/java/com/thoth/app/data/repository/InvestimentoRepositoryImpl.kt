@@ -19,4 +19,7 @@ class InvestimentoRepositoryImpl @Inject constructor(
 
     override suspend fun atualizarCdi(id: Int, request: AtualizarCdiRequest): Result<InvestimentoDto> =
         runCatching { api.atualizarCdi(id, request) }
+
+    override suspend fun deletar(id: Int): Result<Unit> =
+        runCatching { api.deletar(id) }
 }

@@ -21,16 +21,18 @@ func (r *SaldoRepository) Criar(s *model.SaldoInicial) error {
 
 func (r *SaldoRepository) BuscarPorUsuarioBancoReferencia(usuarioID, bancoID uint, referencia time.Time) (*model.SaldoInicial, error) {
 	var saldo model.SaldoInicial
+	// Compara apenas a data (YYYY-MM-DD) para evitar problemas de timezone com coluna `date`
 	err := r.db.Preload("Banco").
-		Where("usuario_id = ? AND banco_id = ? AND referencia = ?", usuarioID, bancoID, referencia).
+		Where("usuario_id = ? AND banco_id = ? AND referencia = ?", usuarioID, bancoID, referencia.Format("2006-01-02")).
 		First(&saldo).Error
 	return &saldo, err
 }
 
 func (r *SaldoRepository) BuscarPorUsuarioReferencia(usuarioID uint, referencia time.Time) ([]model.SaldoInicial, error) {
 	var saldos []model.SaldoInicial
+	// Compara apenas a data (YYYY-MM-DD) para evitar problemas de timezone com coluna `date`
 	err := r.db.Preload("Banco").
-		Where("usuario_id = ? AND referencia = ?", usuarioID, referencia).
+		Where("usuario_id = ? AND referencia = ?", usuarioID, referencia.Format("2006-01-02")).
 		Find(&saldos).Error
 	return saldos, err
 }
