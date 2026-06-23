@@ -12,3 +12,16 @@
 
 # OS
 .DS_Store
+
+# Android build
+app/.gradle/
+app/build/
+app/app/build/
+*.apk
+*.aab
+*.ap_
+local.properties
+
+# Kotlin/Java compiled
+*.class
+*.dex
