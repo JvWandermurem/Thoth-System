@@ -1,0 +1,708 @@
+basePath: /api/v1
+definitions:
+  dto.AtualizarInvestimentoInput:
+    properties:
+      percentual_cdi:
+        type: number
+    required:
+    - percentual_cdi
+    type: object
+  dto.AuthResponse:
+    properties:
+      token:
+        type: string
+      usuario:
+        $ref: '#/definitions/model.Usuario'
+    type: object
+  dto.CadastroInput:
+    properties:
+      email:
+        type: string
+      nome:
+        type: string
+      senha:
+        minLength: 6
+        type: string
+      telegram_chat_id:
+        type: string
+    required:
+    - email
+    - nome
+    - senha
+    type: object
+  dto.CriarBancoInput:
+    properties:
+      codigo:
+        type: string
+      nome:
+        type: string
+    required:
+    - codigo
+    - nome
+    type: object
+  dto.CriarCategoriaInput:
+    properties:
+      codigo:
+        type: string
+      nome:
+        type: string
+    required:
+    - codigo
+    - nome
+    type: object
+  dto.CriarInvestimentoInput:
+    properties:
+      banco_id:
+        type: integer
+      data_aplicacao:
+        type: string
+      nome:
+        type: string
+      percentual_cdi:
+        type: number
+    required:
+    - banco_id
+    - data_aplicacao
+    - nome
+    - percentual_cdi
+    type: object
+  dto.CriarSaldoInput:
+    properties:
+      banco_id:
+        type: integer
+      referencia:
+        type: string
+      valor:
+        type: number
+    required:
+    - banco_id
+    - referencia
+    - valor
+    type: object
+  dto.CriarTransacaoInput:
+    properties:
+      banco_id:
+        type: integer
+      categoria_id:
+        type: integer
+      data:
+        type: string
+      investimento_id:
+        type: integer
+      is_investimento:
+        type: boolean
+      texto_original:
+        type: string
+      tipo:
+        enum:
+        - ENTRADA
+        - SAIDA
+        type: string
+      valor:
+        type: number
+    required:
+    - banco_id
+    - categoria_id
+    - data
+    - tipo
+    - valor
+    type: object
+  dto.IndicadoresResponse:
+    properties:
+      cdi:
+        type: number
+      dolar:
+        type: number
+      euro:
+        type: number
+      selic:
+        type: number
+    type: object
+  dto.LoginInput:
+    properties:
+      email:
+        type: string
+      senha:
+        type: string
+    required:
+    - email
+    - senha
+    type: object
+  dto.ParseTransacaoInput:
+    properties:
+      texto:
+        type: string
+    required:
+    - texto
+    type: object
+  dto.ParseTransacaoResponse:
+    properties:
+      confirmado:
+        type: boolean
+      transacao:
+        $ref: '#/definitions/model.Transacao'
+    type: object
+  dto.SaldoAtualResponse:
+    properties:
+      banco_id:
+        type: integer
+      banco_nome:
+        type: string
+      saldo:
+        type: number
+    type: object
+  dto.SaldoTotalResponse:
+    properties:
+      saldos:
+        items:
+          $ref: '#/definitions/dto.SaldoAtualResponse'
+        type: array
+      total:
+        type: number
+    type: object
+  model.Banco:
+    properties:
+      codigo:
+        type: string
+      id:
+        type: integer
+      nome:
+        type: string
+    type: object
+  model.Categoria:
+    properties:
+      codigo:
+        type: string
+      id:
+        type: integer
+      nome:
+        type: string
+    type: object
+  model.Investimento:
+    properties:
+      ativo:
+        type: boolean
+      banco:
+        $ref: '#/definitions/model.Banco'
+      banco_id:
+        type: integer
+      criado_em:
+        type: string
+      data_aplicacao:
+        type: string
+      id:
+        type: integer
+      nome:
+        type: string
+      percentual_cdi:
+        type: number
+      usuario_id:
+        type: integer
+    type: object
+  model.SaldoInicial:
+    properties:
+      banco:
+        $ref: '#/definitions/model.Banco'
+      banco_id:
+        type: integer
+      criado_em:
+        type: string
+      id:
+        type: integer
+      referencia:
+        type: string
+      usuario_id:
+        type: integer
+      valor:
+        type: number
+    type: object
+  model.Transacao:
+    properties:
+      banco:
+        $ref: '#/definitions/model.Banco'
+      banco_id:
+        type: integer
+      categoria:
+        $ref: '#/definitions/model.Categoria'
+      categoria_id:
+        type: integer
+      criado_em:
+        type: string
+      data:
+        type: string
+      id:
+        type: integer
+      investimento:
+        $ref: '#/definitions/model.Investimento'
+      investimento_id:
+        type: integer
+      is_investimento:
+        type: boolean
+      texto_original:
+        type: string
+      tipo:
+        type: string
+      transferencia_par_id:
+        type: integer
+      usuario_id:
+        type: integer
+      valor:
+        type: number
+    type: object
+  model.Usuario:
+    properties:
+      ativo:
+        type: boolean
+      criado_em:
+        type: string
+      dia_resumo:
+        type: integer
+      email:
+        type: string
+      hora_resumo:
+        type: string
+      id:
+        type: integer
+      nome:
+        type: string
+      telegram_chat_id:
+        type: string
+    type: object
+host: localhost:8080
+info:
+  contact: {}
+  description: API de organização financeira pessoal
+  title: Thoth API
+  version: "1.0"
+paths:
+  /auth/cadastro:
+    post:
+      consumes:
+      - application/json
+      parameters:
+      - description: Dados do cadastro
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/dto.CadastroInput'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/dto.AuthResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "409":
+          description: Conflict
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Cadastrar usuário
+      tags:
+      - auth
+  /auth/login:
+    post:
+      consumes:
+      - application/json
+      parameters:
+      - description: Credenciais
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/dto.LoginInput'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/dto.AuthResponse'
+        "401":
+          description: Unauthorized
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Login
+      tags:
+      - auth
+  /bancos:
+    get:
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            items:
+              $ref: '#/definitions/model.Banco'
+            type: array
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Listar bancos
+      tags:
+      - bancos
+    post:
+      consumes:
+      - application/json
+      parameters:
+      - description: Dados do banco
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/dto.CriarBancoInput'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/model.Banco'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      security:
+      - BearerAuth: []
+      summary: Criar banco
+      tags:
+      - bancos
+  /categorias:
+    get:
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            items:
+              $ref: '#/definitions/model.Categoria'
+            type: array
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Listar categorias
+      tags:
+      - categorias
+    post:
+      consumes:
+      - application/json
+      parameters:
+      - description: Dados da categoria
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/dto.CriarCategoriaInput'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/model.Categoria'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      security:
+      - BearerAuth: []
+      summary: Criar categoria
+      tags:
+      - categorias
+  /indicadores:
+    get:
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/dto.IndicadoresResponse'
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Buscar indicadores de mercado
+      tags:
+      - indicadores
+  /investimentos:
+    get:
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            items:
+              $ref: '#/definitions/model.Investimento'
+            type: array
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      security:
+      - BearerAuth: []
+      summary: Listar investimentos
+      tags:
+      - investimentos
+    post:
+      consumes:
+      - application/json
+      parameters:
+      - description: Dados do investimento
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/dto.CriarInvestimentoInput'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/model.Investimento'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      security:
+      - BearerAuth: []
+      summary: Criar investimento
+      tags:
+      - investimentos
+  /investimentos/{id}/cdi:
+    put:
+      consumes:
+      - application/json
+      parameters:
+      - description: ID do investimento
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Novo percentual CDI
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/dto.AtualizarInvestimentoInput'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/model.Investimento'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      security:
+      - BearerAuth: []
+      summary: Atualizar % CDI do investimento
+      tags:
+      - investimentos
+  /saldos:
+    get:
+      parameters:
+      - description: Mês de referência (YYYY-MM-DD)
+        in: query
+        name: referencia
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/dto.SaldoTotalResponse'
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      security:
+      - BearerAuth: []
+      summary: Buscar saldo atual
+      tags:
+      - saldos
+    post:
+      consumes:
+      - application/json
+      parameters:
+      - description: Saldo inicial por banco
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/dto.CriarSaldoInput'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/model.SaldoInicial'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      security:
+      - BearerAuth: []
+      summary: Configurar saldo inicial
+      tags:
+      - saldos
+  /transacoes:
+    get:
+      parameters:
+      - description: Data início (YYYY-MM-DD)
+        in: query
+        name: inicio
+        type: string
+      - description: Data fim (YYYY-MM-DD)
+        in: query
+        name: fim
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            items:
+              $ref: '#/definitions/model.Transacao'
+            type: array
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      security:
+      - BearerAuth: []
+      summary: Listar transações
+      tags:
+      - transacoes
+    post:
+      consumes:
+      - application/json
+      parameters:
+      - description: Dados da transação
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/dto.CriarTransacaoInput'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/model.Transacao'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      security:
+      - BearerAuth: []
+      summary: Criar transação
+      tags:
+      - transacoes
+  /transacoes/{id}:
+    delete:
+      parameters:
+      - description: ID da transação
+        in: path
+        name: id
+        required: true
+        type: integer
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      security:
+      - BearerAuth: []
+      summary: Deletar transação
+      tags:
+      - transacoes
+  /transacoes/parse:
+    post:
+      consumes:
+      - application/json
+      parameters:
+      - description: Texto do usuário
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/dto.ParseTransacaoInput'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/dto.ParseTransacaoResponse'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      security:
+      - BearerAuth: []
+      summary: Parsear texto via IA
+      tags:
+      - transacoes
+securityDefinitions:
+  BearerAuth:
+    in: header
+    name: Authorization
+    type: apiKey
+swagger: "2.0"

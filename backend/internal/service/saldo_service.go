@@ -1,0 +1,65 @@
+package service
+
+import (
+	"time"
+
+	"github.com/JvWandermurem/thoth-api/internal/dto"
+	"github.com/JvWandermurem/thoth-api/internal/model"
+)
+
+type SaldoService struct {
+	saldoRepo    ISaldoRepository
+	transacaoRepo ITransacaoRepository
+}
+
+func NewSaldoService(saldoRepo ISaldoRepository, transacaoRepo ITransacaoRepository) *SaldoService {
+	return &SaldoService{saldoRepo: saldoRepo, transacaoRepo: transacaoRepo}
+}
+
+func (s *SaldoService) Criar(usuarioID uint, input dto.CriarSaldoInput) (*model.SaldoInicial, error) {
+	saldo := &model.SaldoInicial{
+		UsuarioID:  usuarioID,
+		BancoID:    input.BancoID,
+		Valor:      input.Valor,
+		Referencia: input.Referencia,
+	}
+	return saldo, s.saldoRepo.Criar(saldo)
+}
+
+func (s *SaldoService) BuscarSaldoAtual(usuarioID uint, referencia time.Time) (*dto.SaldoTotalResponse, error) {
+	saldos, err := s.saldoRepo.BuscarPorUsuarioReferencia(usuarioID, referencia)
+	if err != nil {
+		return nil, err
+	}
+
+	transacoes, err := s.transacaoRepo.BuscarPorPeriodo(usuarioID, referencia, time.Now())
+	if err != nil {
+		return nil, err
+	}
+
+	// Calcula saldo atual por banco
+	movimentos := make(map[uint]float64)
+	for _, t := range transacoes {
+		if t.IsInvestimento || t.TransferenciaParID != nil {
+			continue
+		}
+		if t.Tipo == string(model.TipoEntrada) {
+			movimentos[t.BancoID] += t.Valor
+		} else {
+			movimentos[t.BancoID] -= t.Valor
+		}
+	}
+
+	var response dto.SaldoTotalResponse
+	for _, s := range saldos {
+		saldoAtual := s.Valor + movimentos[s.BancoID]
+		response.Saldos = append(response.Saldos, dto.SaldoAtualResponse{
+			BancoID:   s.BancoID,
+			BancoNome: s.Banco.Nome,
+			Saldo:     saldoAtual,
+		})
+		response.Total += saldoAtual
+	}
+
+	return &response, nil
+}
